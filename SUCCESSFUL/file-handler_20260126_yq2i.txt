@@ -1,0 +1,69 @@
+[2026-02-20 16:00:27,027] [INFO] [session-manager] [PID:62710] [TID:0xe4ff] Connection pool successful expanded to 100 connections
+[2026-02-20 16:00:30,705] [DEBUG] [session-manager] [PID:22652] [TID:0x137f] Processing batch BATCH-ASH0PC — 537 items queued
+[2026-02-20 16:00:34,963] [DEBUG] [session-manager] [PID:22518] [TID:0xe946] Health check successful — all services responding
+[2026-02-20 16:00:37,001] [INFO] [session-manager] [PID:51184] [TID:0x5c44] Rotating log file — archiving config.yml
+[2026-02-20 16:00:40,314] [DEBUG] [session-manager] [PID:2033] [TID:0xcdb4] Listening on 0.0.0.0:9200
+[2026-02-20 16:00:43,022] [INFO] [session-manager] [PID:63115] [TID:0xf98f] Batch job completed successful — processed 7294 records
+[2026-02-20 16:00:47,379] [INFO] [session-manager] [PID:52045] [TID:0xeb44] Incoming request: GET /auth/token from 147.137.53.87
+[2026-02-20 16:00:48,761] [DEBUG] [session-manager] [PID:3844] [TID:0xe5f2] Rotating log file — archiving config.yml
+[2026-02-20 16:00:51,488] [INFO] [session-manager] [PID:51160] [TID:0xc1b9] Garbage collection completed in 1561ms — freed 3605MB
+[2026-02-20 16:00:53,844] [INFO] [session-manager] [PID:43673] [TID:0xa4ac] Starting scheduled job: generate_reports
+[2026-02-20 16:00:55,950] [INFO] [session-manager] [PID:2619] [TID:0xa2af] Health check successful — all services responding
+[2026-02-20 16:00:57,069] [DEBUG] [session-manager] [PID:22380] [TID:0xebcc] New client connection from 65.76.159.173:8080
+[2026-02-20 16:00:57,184] [INFO] [session-manager] [PID:9264] [TID:0x12bb] Worker thread pool initialized with 6408 threads
+[2026-02-20 16:01:01,342] [INFO] [session-manager] [PID:58883] [TID:0x8ded] New client connection from 53.163.111.179:8080
+[2026-02-20 16:01:05,844] [DEBUG] [session-manager] [PID:61763] [TID:0x2b63] Processing batch BATCH-B1YDQC — 6276 items queued
+[2026-02-20 16:01:10,838] [DEBUG] [session-manager] [PID:6387] [TID:0xa26a] Batch job completed successful — processed 961 records
+[2026-02-20 16:01:11,658] [INFO] [session-manager] [PID:21172] [TID:0x518f] Garbage collection completed in 3834ms — freed 887MB
+[2026-02-20 16:01:15,111] [INFO] [session-manager] [PID:36112] [TID:0x6f6c] User authentication successful for user_id=hbzk19
+[2026-02-20 16:01:15,276] [INFO] [session-manager] [PID:16726] [TID:0x2540] Processing batch BATCH-EV7L16 — 2683 items queued
+[2026-02-20 16:01:18,476] [INFO] [session-manager] [PID:35773] [TID:0x313f] Cache refresh successful — 1212 entries updated
+[2026-02-20 16:01:21,832] [DEBUG] [session-manager] [PID:50097] [TID:0xedb3] Starting scheduled job: cleanup_expired_sessions
+[2026-02-20 16:01:26,464] [INFO] [session-manager] [PID:4849] [TID:0x2072] Garbage collection completed in 7566ms — freed 1620MB
+[2026-02-20 16:01:31,439] [DEBUG] [session-manager] [PID:2334] [TID:0x95e3] Worker thread pool initialized with 2070 threads
+[2026-02-20 16:01:33,630] [INFO] [session-manager] [PID:33059] [TID:0x5938] File upload successful: backup.tar.gz (9551KB)
+[2026-02-20 16:01:34,267] [INFO] [session-manager] [PID:15069] [TID:0xe932] Incoming request: POST /api/v1/payments from 54.219.101.20
+[2026-02-20 16:01:34,421] [DEBUG] [session-manager] [PID:5742] [TID:0xc820] Rotating log file — archiving config.yml
+[2026-02-20 16:01:38,744] [DEBUG] [session-manager] [PID:10851] [TID:0x38cb] Processing batch BATCH-GPOI5D — 9012 items queued
+[2026-02-20 16:01:40,395] [INFO] [session-manager] [PID:13585] [TID:0x8dc5] Health check successful — all services responding
+[2026-02-20 16:01:42,088] [INFO] [session-manager] [PID:2667] [TID:0x8212] Starting scheduled job: purge_cache
+[2026-02-20 16:01:42,986] [INFO] [session-manager] [PID:60759] [TID:0xc495] Garbage collection completed in 4240ms — freed 941MB
+[2026-02-20 16:01:46,502] [INFO] [session-manager] [PID:8075] [TID:0x804a] Health check successful — all services responding
+[2026-02-20 16:01:49,989] [DEBUG] [session-manager] [PID:46959] [TID:0x40fe] Worker thread pool initialized with 3619 threads
+[2026-02-20 16:01:50,109] [INFO] [session-manager] [PID:56953] [TID:0xe529] Processing batch BATCH-FT8TEC — 2807 items queued
+[2026-02-20 16:01:52,427] [INFO] [session-manager] [PID:24309] [TID:0x687f] User authentication successful for user_id=sabq2w
+[2026-02-20 16:01:54,430] [DEBUG] [session-manager] [PID:41868] [TID:0x5bff] Listening on 0.0.0.0:27017
+[2026-02-20 16:01:55,219] [DEBUG] [session-manager] [PID:26290] [TID:0xcf00] Worker thread pool initialized with 4011 threads
+[2026-02-20 16:02:00,153] [DEBUG] [session-manager] [PID:59874] [TID:0x271d] Database query executed successful — 16202 rows returned
+[2026-02-20 16:02:01,936] [DEBUG] [session-manager] [PID:54640] [TID:0x2590] Rotating log file — archiving config.yml
+[2026-02-20 16:02:05,502] [DEBUG] [session-manager] [PID:28667] [TID:0x44a9] Starting scheduled job: cleanup_expired_sessions
+[2026-02-20 16:02:10,057] [INFO] [session-manager] [PID:58346] [TID:0x4a8d] Processing batch BATCH-Y4REUF — 9771 items queued
+[2026-02-20 16:02:12,353] [DEBUG] [session-manager] [PID:64410] [TID:0x260c] Worker thread pool initialized with 8047 threads
+[2026-02-20 16:02:12,747] [DEBUG] [session-manager] [PID:45669] [TID:0x1e29] Garbage collection completed in 7714ms — freed 3226MB
+[2026-02-20 16:02:16,446] [DEBUG] [session-manager] [PID:46207] [TID:0xcb71] Payment transaction successful — txn_id=TXN-XIDQDJS23G
+[2026-02-20 16:02:17,914] [INFO] [session-manager] [PID:50474] [TID:0x63cb] Incoming request: GET /health from 181.238.115.247
+[2026-02-20 16:02:21,031] [DEBUG] [session-manager] [PID:9683] [TID:0x8780] Incoming request: POST /api/v1/users from 92.51.66.163
+[2026-02-20 16:02:23,359] [INFO] [session-manager] [PID:48358] [TID:0xd770] Rotating log file — archiving data.csv
+[2026-02-20 16:02:24,567] [INFO] [session-manager] [PID:63405] [TID:0x71a2] Loading configuration from /etc/app/config.yml
+[2026-02-20 16:02:29,223] [INFO] [session-manager] [PID:29817] [TID:0xb5a5] Webhook delivery successful to endpoint https://hooks.example.com/205cf8
+[2026-02-20 16:02:33,650] [INFO] [session-manager] [PID:65135] [TID:0x93e0] Incoming request: POST /health from 132.60.27.187
+[2026-02-20 16:02:35,761] [INFO] [session-manager] [PID:10890] [TID:0x9eb2] Email delivery successful to user406@example.com
+[2026-02-20 16:02:39,087] [DEBUG] [session-manager] [PID:8104] [TID:0x9e92] SSL certificate verification successful for api.example.com
+[2026-02-20 16:02:43,641] [INFO] [session-manager] [PID:47928] [TID:0x71b5] Rotating log file — archiving upload.png
+[2026-02-20 16:02:44,003] [INFO] [session-manager] [PID:17437] [TID:0x72d3] New client connection from 55.102.50.186:5432
+[2026-02-20 16:02:47,133] [INFO] [session-manager] [PID:55037] [TID:0xe133] Payment transaction successful — txn_id=TXN-7AHT29980L
+[2026-02-20 16:02:51,669] [INFO] [session-manager] [PID:40687] [TID:0x88bc] Rotating log file — archiving config.yml
+[2026-02-20 16:02:52,810] [INFO] [session-manager] [PID:38937] [TID:0x86c7] Backup completed successful — snapshot_id=snap-w29gkw50
+[2026-02-20 16:02:56,242] [INFO] [session-manager] [PID:11371] [TID:0x75d7] Listening on 0.0.0.0:6379
+[2026-02-20 16:02:59,471] [INFO] [session-manager] [PID:64043] [TID:0x8879] SSL certificate verification successful for cdn.example.com
+[2026-02-20 16:03:02,604] [INFO] [session-manager] [PID:34583] [TID:0xdd38] New client connection from 22.168.24.17:5432
+[2026-02-20 16:03:03,835] [DEBUG] [session-manager] [PID:62716] [TID:0xfd66] Database query executed successful — 17051 rows returned
+[2026-02-20 16:03:07,307] [INFO] [session-manager] [PID:56010] [TID:0x9143] Loading configuration from /etc/app/config.yml
+[2026-02-20 16:03:07,940] [INFO] [session-manager] [PID:54447] [TID:0xdfb3] Heartbeat received from node node-05
+[2026-02-20 16:03:10,877] [INFO] [session-manager] [PID:56066] [TID:0xba0b] Incoming request: GET /api/v1/payments from 56.127.123.196
+[2026-02-20 16:03:15,406] [DEBUG] [session-manager] [PID:60430] [TID:0xad7c] File upload successful: backup.tar.gz (9319KB)
+[2026-02-20 16:03:15,615] [INFO] [session-manager] [PID:46717] [TID:0xd539] Session token renewal successful for session=vburt51ug0tw
+[2026-02-20 16:03:19,384] [INFO] [session-manager] [PID:39342] [TID:0xbaca] Processing batch BATCH-V2DJ7S — 7707 items queued
+[2026-02-20 16:03:23,126] [INFO] [session-manager] [PID:46639] [TID:0x9325] Garbage collection completed in 2628ms — freed 1037MB
+[2026-02-20 16:03:23,486] [INFO] [session-manager] [PID:29123] [TID:0x3055] Payment transaction successful — txn_id=TXN-WNG795NIZ7
+[2026-02-20 16:03:27,489] [INFO] [session-manager] [PID:32227] [TID:0x34bd] Connection pool successful expanded to 50 connections

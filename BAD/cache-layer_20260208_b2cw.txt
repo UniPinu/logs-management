@@ -1,0 +1,48 @@
+[2026-02-20 16:00:26,753] [WARNING] [email-service] [PID:60224] [TID:0x2e32] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-20 16:00:27,416] [WARNING] [email-service] [PID:45892] [TID:0x6e22] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-20 16:00:32,239] [ERROR] [email-service] [PID:39638] [TID:0xa50a] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-20 16:00:36,858] [CRITICAL] [email-service] [PID:55081] [TID:0x53b4] error: Disk space critically low on /dev/sda1 (91% used)
+[2026-02-20 16:00:37,785] [WARNING] [email-service] [PID:43747] [TID:0x3731] error: Memory allocation failed — OOM killer invoked for PID 35320
+[2026-02-20 16:00:41,111] [INFO] [email-service] [PID:58919] [TID:0x3c25] Listening on 0.0.0.0:9200
+[2026-02-20 16:00:46,020] [INFO] [email-service] [PID:62692] [TID:0x8957] Starting scheduled job: purge_cache
+[2026-02-20 16:00:49,446] [INFO] [email-service] [PID:52992] [TID:0x87e0] Incoming request: GET /api/v1/users from 102.182.108.21
+[2026-02-20 16:00:53,664] [INFO] [email-service] [PID:27680] [TID:0xd7cb] Loading configuration from /etc/app/config.yml
+[2026-02-20 16:00:55,827] [DEBUG] [email-service] [PID:8185] [TID:0x2b62] Listening on 0.0.0.0:6379
+[2026-02-20 16:00:56,721] [ERROR] [email-service] [PID:9236] [TID:0x561b] error: Authentication failed for user_id=03kbf5 — invalid credentials
+[2026-02-20 16:01:00,932] [INFO] [email-service] [PID:5488] [TID:0x6297] Worker thread pool initialized with 1572 threads
+[2026-02-20 16:01:05,515] [WARNING] [email-service] [PID:8229] [TID:0x1c04] error: Max retry attempts (5) reached for queue message id=c9qs4lpinb
+[2026-02-20 16:01:07,167] [INFO] [email-service] [PID:48902] [TID:0xdcc1] Garbage collection completed in 7966ms — freed 2243MB
+[2026-02-20 16:01:09,179] [INFO] [email-service] [PID:35660] [TID:0x12c2] Processing batch BATCH-71XVPV — 1390 items queued
+[2026-02-20 16:01:11,250] [INFO] [email-service] [PID:42640] [TID:0xab86] Loading configuration from /etc/app/config.yml
+[2026-02-20 16:01:15,662] [WARNING] [email-service] [PID:10201] [TID:0xa94c] error: Disk space critically low on /dev/sda1 (92% used)
+[2026-02-20 16:01:17,134] [INFO] [email-service] [PID:7375] [TID:0x387c] Starting scheduled job: cleanup_expired_sessions
+[2026-02-20 16:01:20,631] [WARNING] [email-service] [PID:51644] [TID:0xf774] error: SSL handshake error with upstream server — certificate expired
+[2026-02-20 16:01:22,786] [DEBUG] [email-service] [PID:41904] [TID:0x6736] Worker thread pool initialized with 8914 threads
+[2026-02-20 16:01:23,967] [DEBUG] [email-service] [PID:32607] [TID:0x7f93] New client connection from 57.43.16.32:8443
+[2026-02-20 16:01:27,124] [ERROR] [email-service] [PID:54001] [TID:0xb767] error: Connection refused to database host 10.0.3.40:9200
+[2026-02-20 16:01:27,323] [WARNING] [email-service] [PID:39241] [TID:0xc3ef] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-20 16:01:30,272] [CRITICAL] [email-service] [PID:41384] [TID:0x4af6] error: Connection refused to database host 10.0.3.135:5432
+[2026-02-20 16:01:33,545] [CRITICAL] [email-service] [PID:51014] [TID:0x623d] error: DNS resolution failed for host cache-01.internal
+[2026-02-20 16:01:33,949] [DEBUG] [email-service] [PID:31675] [TID:0x48c0] Heartbeat received from node node-06
+[2026-02-20 16:01:35,594] [CRITICAL] [email-service] [PID:58435] [TID:0xb4c7] error: DNS resolution failed for host queue.internal
+[2026-02-20 16:01:36,556] [WARNING] [email-service] [PID:23077] [TID:0x5acd] error: Failed to parse JSON payload — unexpected token at position 391
+[2026-02-20 16:01:39,925] [DEBUG] [email-service] [PID:18884] [TID:0x87ac] Loading configuration from /etc/app/config.yml
+[2026-02-20 16:01:42,918] [INFO] [email-service] [PID:59732] [TID:0x2ab1] Incoming request: POST /auth/token from 12.81.24.228
+[2026-02-20 16:01:42,970] [CRITICAL] [email-service] [PID:26047] [TID:0xd07d] error: SSL handshake error with upstream server — certificate expired
+[2026-02-20 16:01:47,687] [ERROR] [email-service] [PID:17576] [TID:0x8200] error: Max retry attempts (5) reached for queue message id=welqfvqrc6
+[2026-02-20 16:01:51,464] [DEBUG] [email-service] [PID:42524] [TID:0xf832] Worker thread pool initialized with 8838 threads
+[2026-02-20 16:01:54,391] [CRITICAL] [email-service] [PID:22311] [TID:0xcf4c] error: Disk space critically low on /dev/sda1 (98% used)
+[2026-02-20 16:01:57,668] [CRITICAL] [email-service] [PID:8465] [TID:0x74ba] error: SSL handshake error with upstream server — certificate expired
+[2026-02-20 16:02:00,611] [INFO] [email-service] [PID:24013] [TID:0xaa83] Rotating log file — archiving upload.png
+[2026-02-20 16:02:05,249] [CRITICAL] [email-service] [PID:27483] [TID:0xcd73] error: Unable to write to file /var/log/app/config.yml — Permission denied
+[2026-02-20 16:02:07,021] [CRITICAL] [email-service] [PID:34832] [TID:0x7f52] error: DNS resolution failed for host db-primary.internal
+[2026-02-20 16:02:11,913] [INFO] [email-service] [PID:27375] [TID:0xc0d5] Rotating log file — archiving data.csv
+[2026-02-20 16:02:15,287] [DEBUG] [email-service] [PID:7211] [TID:0xf6b5] Garbage collection completed in 1214ms — freed 833MB
+[2026-02-20 16:02:16,186] [WARNING] [email-service] [PID:14819] [TID:0xa58a] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-20 16:02:18,111] [DEBUG] [email-service] [PID:31137] [TID:0x97a3] Processing batch BATCH-WLREUE — 1675 items queued
+[2026-02-20 16:02:21,009] [INFO] [email-service] [PID:4280] [TID:0x4865] Heartbeat received from node node-10
+[2026-02-20 16:02:23,955] [INFO] [email-service] [PID:12314] [TID:0x6dc4] Heartbeat received from node node-11
+[2026-02-20 16:02:25,334] [CRITICAL] [email-service] [PID:9588] [TID:0xde6c] error: Max retry attempts (5) reached for queue message id=hh4dl6987i
+[2026-02-20 16:02:29,208] [CRITICAL] [email-service] [PID:35881] [TID:0xfcfc] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-20 16:02:31,510] [ERROR] [email-service] [PID:38240] [TID:0xf1c8] error: Failed to parse JSON payload — unexpected token at position 72
+[2026-02-20 16:02:35,746] [DEBUG] [email-service] [PID:22948] [TID:0x4811] Processing batch BATCH-ODC596 — 4793 items queued

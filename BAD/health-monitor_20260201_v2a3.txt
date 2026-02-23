@@ -1,0 +1,37 @@
+[2026-02-20 23:00:23,790] [INFO] [auth-service] [PID:64829] [TID:0xbe27] Processing batch BATCH-EYKKAW — 2627 items queued
+[2026-02-20 23:00:24,767] [INFO] [auth-service] [PID:7497] [TID:0x3f9a] Worker thread pool initialized with 1249 threads
+[2026-02-20 23:00:28,436] [DEBUG] [auth-service] [PID:2540] [TID:0xd53a] Heartbeat received from node node-05
+[2026-02-20 23:00:30,058] [INFO] [auth-service] [PID:36409] [TID:0x6b59] Worker thread pool initialized with 1782 threads
+[2026-02-20 23:00:34,316] [ERROR] [auth-service] [PID:51158] [TID:0xf094] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-20 23:00:36,034] [INFO] [auth-service] [PID:7687] [TID:0xa202] Incoming request: GET /api/v1/payments from 106.99.218.197
+[2026-02-20 23:00:36,716] [DEBUG] [auth-service] [PID:12304] [TID:0xd35b] Starting scheduled job: sync_inventory
+[2026-02-20 23:00:41,153] [DEBUG] [auth-service] [PID:5702] [TID:0xba34] Garbage collection completed in 9085ms — freed 2315MB
+[2026-02-20 23:00:46,025] [DEBUG] [auth-service] [PID:16989] [TID:0x1069] Starting scheduled job: purge_cache
+[2026-02-20 23:00:50,990] [INFO] [auth-service] [PID:4496] [TID:0xb3a7] Processing batch BATCH-FHRG26 — 4607 items queued
+[2026-02-20 23:00:54,513] [INFO] [auth-service] [PID:50082] [TID:0xe6e3] Incoming request: PATCH /auth/token from 181.34.232.254
+[2026-02-20 23:00:58,331] [DEBUG] [auth-service] [PID:61671] [TID:0xc4cd] Loading configuration from /etc/app/config.yml
+[2026-02-20 23:01:02,550] [ERROR] [auth-service] [PID:55754] [TID:0x2075] error: Unable to write to file /var/log/app/upload.png — Permission denied
+[2026-02-20 23:01:02,952] [CRITICAL] [auth-service] [PID:34447] [TID:0x6ffa] error: Failed to parse JSON payload — unexpected token at position 298
+[2026-02-20 23:01:07,428] [CRITICAL] [auth-service] [PID:15427] [TID:0x668c] error: Unable to write to file /var/log/app/backup.tar.gz — Permission denied
+[2026-02-20 23:01:11,402] [INFO] [auth-service] [PID:51281] [TID:0xe6c9] Processing batch BATCH-BE3ELJ — 4479 items queued
+[2026-02-20 23:01:12,121] [INFO] [auth-service] [PID:20952] [TID:0x343e] Heartbeat received from node node-03
+[2026-02-20 23:01:15,040] [DEBUG] [auth-service] [PID:41644] [TID:0x1141] Listening on 0.0.0.0:9200
+[2026-02-20 23:01:15,974] [CRITICAL] [auth-service] [PID:4835] [TID:0xb9d6] error: Memory allocation failed — OOM killer invoked for PID 46777
+[2026-02-20 23:01:18,027] [INFO] [auth-service] [PID:30154] [TID:0xad20] New client connection from 87.231.145.217:3306
+[2026-02-20 23:01:20,421] [DEBUG] [auth-service] [PID:16963] [TID:0x4d20] Loading configuration from /etc/app/config.yml
+[2026-02-20 23:01:24,319] [INFO] [auth-service] [PID:33794] [TID:0x3cee] Starting scheduled job: generate_reports
+[2026-02-20 23:01:28,057] [INFO] [auth-service] [PID:20027] [TID:0x5311] Processing batch BATCH-ZN1IW7 — 6370 items queued
+[2026-02-20 23:01:28,146] [ERROR] [auth-service] [PID:20599] [TID:0xd368] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-20 23:01:31,905] [INFO] [auth-service] [PID:39440] [TID:0x44b7] New client connection from 156.92.45.236:5432
+[2026-02-20 23:01:33,279] [INFO] [auth-service] [PID:32854] [TID:0x439a] Listening on 0.0.0.0:8443
+[2026-02-20 23:01:33,516] [ERROR] [auth-service] [PID:64779] [TID:0x28b8] error: Unable to write to file /var/log/app/backup.tar.gz — Permission denied
+[2026-02-20 23:01:37,689] [WARNING] [auth-service] [PID:56678] [TID:0x310c] error: Authentication failed for user_id=avg04b — invalid credentials
+[2026-02-20 23:01:39,068] [ERROR] [auth-service] [PID:5083] [TID:0xe3fe] error: Failed to parse JSON payload — unexpected token at position 155
+[2026-02-20 23:01:43,575] [WARNING] [auth-service] [PID:29057] [TID:0xc84a] error: Max retry attempts (5) reached for queue message id=izdgx6cv5z
+[2026-02-20 23:01:47,474] [WARNING] [auth-service] [PID:42914] [TID:0x9f05] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-20 23:01:48,087] [DEBUG] [auth-service] [PID:18107] [TID:0x8665] Incoming request: POST /api/v1/payments from 31.178.219.33
+[2026-02-20 23:01:51,882] [INFO] [auth-service] [PID:60525] [TID:0xd743] Starting scheduled job: sync_inventory
+[2026-02-20 23:01:55,030] [INFO] [auth-service] [PID:26841] [TID:0x5fe3] Incoming request: POST /api/v1/orders from 103.28.212.57
+[2026-02-20 23:01:58,371] [INFO] [auth-service] [PID:34302] [TID:0xfedb] Rotating log file — archiving report.pdf
+[2026-02-20 23:02:00,477] [INFO] [auth-service] [PID:63142] [TID:0x902c] Worker thread pool initialized with 3167 threads
+[2026-02-20 23:02:04,343] [WARNING] [auth-service] [PID:6953] [TID:0xc8c9] error: Connection refused to database host 10.0.3.50:9200

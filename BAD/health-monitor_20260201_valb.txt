@@ -1,0 +1,48 @@
+[2026-02-22 15:00:26,772] [CRITICAL] [auth-service] [PID:47916] [TID:0x4768] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:206)
+    at java.base/java.lang.Thread.run(Thread.java:849)
+[2026-02-22 15:00:28,359] [INFO] [auth-service] [PID:4333] [TID:0x89d6] Loading configuration from /etc/app/config.yml
+[2026-02-22 15:00:31,085] [INFO] [auth-service] [PID:45656] [TID:0x8056] Processing batch BATCH-5LKTNK — 8755 items queued
+[2026-02-22 15:00:34,542] [INFO] [auth-service] [PID:31482] [TID:0xf25b] Heartbeat received from node node-07
+[2026-02-22 15:00:37,138] [INFO] [auth-service] [PID:61279] [TID:0x76bb] Heartbeat received from node node-01
+[2026-02-22 15:00:41,103] [INFO] [auth-service] [PID:15381] [TID:0xa932] Listening on 0.0.0.0:9200
+[2026-02-22 15:00:43,690] [CRITICAL] [auth-service] [PID:10660] [TID:0xbf1c] exception: SocketTimeoutException after 6453ms waiting on port 9200
+[2026-02-22 15:00:48,179] [CRITICAL] [auth-service] [PID:6867] [TID:0x9864] exception: IndexOutOfBoundsException — tried to access index 30 of array with length 2
+[2026-02-22 15:00:49,131] [CRITICAL] [auth-service] [PID:56603] [TID:0x4a94] exception: ArithmeticException — division by zero in module billing.calculator
+[2026-02-22 15:00:52,184] [INFO] [auth-service] [PID:24051] [TID:0xc30c] Processing batch BATCH-5VH0II — 1865 items queued
+[2026-02-22 15:00:56,630] [CRITICAL] [auth-service] [PID:18556] [TID:0xc3ff] exception: IllegalStateException — cannot modify resource after finalization
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:276)
+    at java.base/java.lang.Thread.run(Thread.java:885)
+[2026-02-22 15:00:57,952] [DEBUG] [auth-service] [PID:8040] [TID:0xca59] Incoming request: PATCH /api/v1/orders from 67.164.225.237
+[2026-02-22 15:00:59,273] [DEBUG] [auth-service] [PID:47764] [TID:0xd1c3] Processing batch BATCH-40ZNPB — 4776 items queued
+[2026-02-22 15:01:03,721] [INFO] [auth-service] [PID:16895] [TID:0x9bfa] Heartbeat received from node node-05
+[2026-02-22 15:01:05,475] [CRITICAL] [auth-service] [PID:12018] [TID:0x5221] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:235)
+    at java.base/java.lang.Thread.run(Thread.java:850)
+[2026-02-22 15:01:05,912] [CRITICAL] [auth-service] [PID:23997] [TID:0xabd2] exception: SerializationException — unable to deserialize message from topic 'user-updates'
+[2026-02-22 15:01:09,695] [INFO] [auth-service] [PID:21703] [TID:0x3e8f] Heartbeat received from node node-12
+[2026-02-22 15:01:12,262] [INFO] [auth-service] [PID:29056] [TID:0xf291] Processing batch BATCH-U1LW04 — 592 items queued
+[2026-02-22 15:01:15,693] [DEBUG] [auth-service] [PID:19574] [TID:0x4f2e] Rotating log file — archiving report.pdf
+[2026-02-22 15:01:18,493] [INFO] [auth-service] [PID:46156] [TID:0xd79a] Loading configuration from /etc/app/config.yml
+[2026-02-22 15:01:20,230] [INFO] [auth-service] [PID:1084] [TID:0x3e01] Processing batch BATCH-CD6MXA — 9514 items queued
+[2026-02-22 15:01:21,539] [CRITICAL] [auth-service] [PID:38806] [TID:0x52c3] exception: ClassCastException — cannot cast Integer to UserDTO
+[2026-02-22 15:01:22,983] [INFO] [auth-service] [PID:58206] [TID:0x3f0f] Loading configuration from /etc/app/config.yml
+[2026-02-22 15:01:23,746] [CRITICAL] [auth-service] [PID:48903] [TID:0x7d3f] exception: ClassCastException — cannot cast String to UserDTO
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:132)
+    at java.base/java.lang.Thread.run(Thread.java:867)
+[2026-02-22 15:01:26,613] [INFO] [auth-service] [PID:38610] [TID:0xd001] New client connection from 141.252.166.197:8080
+[2026-02-22 15:01:30,560] [CRITICAL] [auth-service] [PID:31796] [TID:0xae2d] exception: ConnectionPoolExhaustedException — all 25 connections in use
+[2026-02-22 15:01:33,648] [CRITICAL] [auth-service] [PID:39882] [TID:0xc3c9] exception: IndexOutOfBoundsException — tried to access index 75 of array with length 3
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:172)
+    at java.base/java.lang.Thread.run(Thread.java:839)
+[2026-02-22 15:01:35,324] [INFO] [auth-service] [PID:46179] [TID:0xd2a4] New client connection from 82.16.44.149:8443
+[2026-02-22 15:01:39,610] [INFO] [auth-service] [PID:32099] [TID:0xa8f7] Worker thread pool initialized with 7881 threads
+[2026-02-22 15:01:39,951] [CRITICAL] [auth-service] [PID:6029] [TID:0x942b] exception: ArithmeticException — division by zero in module billing.calculator
+[2026-02-22 15:01:42,709] [INFO] [auth-service] [PID:57607] [TID:0xf3a7] Loading configuration from /etc/app/config.yml
+[2026-02-22 15:01:43,892] [CRITICAL] [auth-service] [PID:59310] [TID:0x1ab5] exception: SocketTimeoutException after 4322ms waiting on port 6379
+[2026-02-22 15:01:48,168] [CRITICAL] [auth-service] [PID:31817] [TID:0xfd76] exception: FileNotFoundException — /opt/app/config/upload.png does not exist

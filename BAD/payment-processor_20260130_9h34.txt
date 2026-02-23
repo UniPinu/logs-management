@@ -1,0 +1,100 @@
+[2026-02-21 15:00:26,373] [INFO] [scheduler] [PID:14514] [TID:0xe8d2] Worker thread pool initialized with 5542 threads
+[2026-02-21 15:00:29,623] [INFO] [scheduler] [PID:5455] [TID:0x3bca] Rotating log file — archiving upload.png
+[2026-02-21 15:00:31,563] [INFO] [scheduler] [PID:60660] [TID:0x5959] Incoming request: PUT /auth/token from 168.37.6.237
+[2026-02-21 15:00:33,887] [CRITICAL] [scheduler] [PID:6407] [TID:0xb6c8] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-21 15:00:38,676] [WARNING] [scheduler] [PID:30157] [TID:0x2cd8] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 15:00:41,837] [INFO] [scheduler] [PID:10879] [TID:0xa321] Listening on 0.0.0.0:5432
+[2026-02-21 15:00:46,382] [DEBUG] [scheduler] [PID:26051] [TID:0xda17] Heartbeat received from node node-07
+[2026-02-21 15:00:46,528] [ERROR] [scheduler] [PID:61289] [TID:0xa7ec] error: Unable to write to file /var/log/app/config.yml — Permission denied
+[2026-02-21 15:00:51,228] [INFO] [scheduler] [PID:62238] [TID:0x34c8] Starting scheduled job: sync_inventory
+[2026-02-21 15:00:55,718] [INFO] [scheduler] [PID:12541] [TID:0x4140] Processing batch BATCH-ES13KE — 5957 items queued
+[2026-02-21 15:00:57,102] [INFO] [scheduler] [PID:64828] [TID:0xeb7c] Heartbeat received from node node-09
+[2026-02-21 15:00:59,795] [DEBUG] [scheduler] [PID:28106] [TID:0x25da] Starting scheduled job: purge_cache
+[2026-02-21 15:01:04,387] [INFO] [scheduler] [PID:47153] [TID:0x71a3] Loading configuration from /etc/app/config.yml
+[2026-02-21 15:01:06,983] [WARNING] [scheduler] [PID:48610] [TID:0xf83b] error: Connection refused to database host 10.0.3.240:5432
+[2026-02-21 15:01:09,048] [INFO] [scheduler] [PID:26412] [TID:0x24bb] Incoming request: PATCH /api/v1/orders from 101.217.71.19
+[2026-02-21 15:01:10,031] [ERROR] [scheduler] [PID:14453] [TID:0x6ae2] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 15:01:10,872] [INFO] [scheduler] [PID:48256] [TID:0xe8c5] Worker thread pool initialized with 5594 threads
+[2026-02-21 15:01:15,702] [WARNING] [scheduler] [PID:63895] [TID:0xf900] error: Connection refused to database host 10.0.3.213:5432
+[2026-02-21 15:01:17,088] [ERROR] [scheduler] [PID:24144] [TID:0x457d] error: Rate limit exceeded for client IP 107.255.16.214 — 429 Too Many Requests
+[2026-02-21 15:01:22,087] [INFO] [scheduler] [PID:16358] [TID:0xf99e] Processing batch BATCH-PX8L00 — 9089 items queued
+[2026-02-21 15:01:24,261] [CRITICAL] [scheduler] [PID:43735] [TID:0xe44c] error: DNS resolution failed for host cache-01.internal
+[2026-02-21 15:01:24,654] [INFO] [scheduler] [PID:24582] [TID:0x6b82] Loading configuration from /etc/app/config.yml
+[2026-02-21 15:01:25,523] [WARNING] [scheduler] [PID:38724] [TID:0x44ad] error: Memory allocation failed — OOM killer invoked for PID 54568
+[2026-02-21 15:01:26,059] [INFO] [scheduler] [PID:31241] [TID:0x4e3f] New client connection from 169.119.243.119:8080
+[2026-02-21 15:01:30,561] [INFO] [scheduler] [PID:34869] [TID:0x72e5] Starting scheduled job: generate_reports
+[2026-02-21 15:01:33,184] [ERROR] [scheduler] [PID:21147] [TID:0xf43a] error: DNS resolution failed for host queue.internal
+[2026-02-21 15:01:34,768] [CRITICAL] [scheduler] [PID:22337] [TID:0xcc88] error: Rate limit exceeded for client IP 39.58.85.198 — 429 Too Many Requests
+[2026-02-21 15:01:37,301] [ERROR] [scheduler] [PID:65216] [TID:0x64a8] error: DNS resolution failed for host db-primary.internal
+[2026-02-21 15:01:39,005] [INFO] [scheduler] [PID:34748] [TID:0xc765] New client connection from 176.42.180.95:6379
+[2026-02-21 15:01:39,949] [INFO] [scheduler] [PID:44762] [TID:0x5129] Worker thread pool initialized with 1751 threads
+[2026-02-21 15:01:42,193] [INFO] [scheduler] [PID:9129] [TID:0x7340] Rotating log file — archiving config.yml
+[2026-02-21 15:01:44,953] [ERROR] [scheduler] [PID:53990] [TID:0x43f3] error: DNS resolution failed for host cache-01.internal
+[2026-02-21 15:01:48,684] [INFO] [scheduler] [PID:5204] [TID:0x9473] Incoming request: PUT /health from 90.88.154.232
+[2026-02-21 15:01:49,234] [INFO] [scheduler] [PID:34856] [TID:0x3b21] Rotating log file — archiving upload.png
+[2026-02-21 15:01:50,534] [INFO] [scheduler] [PID:27431] [TID:0x3288] Worker thread pool initialized with 5856 threads
+[2026-02-21 15:01:53,528] [ERROR] [scheduler] [PID:60914] [TID:0x93a9] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 15:01:57,716] [CRITICAL] [scheduler] [PID:17876] [TID:0x2868] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 15:02:02,491] [ERROR] [scheduler] [PID:31019] [TID:0xb15c] error: DNS resolution failed for host cache-01.internal
+[2026-02-21 15:02:02,633] [ERROR] [scheduler] [PID:26755] [TID:0x87a9] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 15:02:06,312] [INFO] [scheduler] [PID:52866] [TID:0x76b2] Heartbeat received from node node-12
+[2026-02-21 15:02:10,849] [INFO] [scheduler] [PID:15408] [TID:0x2dcb] Garbage collection completed in 1221ms — freed 4031MB
+[2026-02-21 15:02:15,559] [INFO] [scheduler] [PID:4642] [TID:0xfc42] Worker thread pool initialized with 8056 threads
+[2026-02-21 15:02:19,041] [WARNING] [scheduler] [PID:36484] [TID:0xa5f7] error: Max retry attempts (5) reached for queue message id=ymr2gbe4hz
+[2026-02-21 15:02:22,619] [DEBUG] [scheduler] [PID:51745] [TID:0x96ed] Rotating log file — archiving backup.tar.gz
+[2026-02-21 15:02:24,569] [INFO] [scheduler] [PID:15575] [TID:0x365b] Listening on 0.0.0.0:9200
+[2026-02-21 15:02:26,654] [INFO] [scheduler] [PID:48122] [TID:0x8ccd] Starting scheduled job: purge_cache
+[2026-02-21 15:02:27,013] [ERROR] [scheduler] [PID:8292] [TID:0x59c8] error: Disk space critically low on /dev/sda1 (91% used)
+[2026-02-21 15:02:29,413] [INFO] [scheduler] [PID:7933] [TID:0xd058] Rotating log file — archiving config.yml
+[2026-02-21 15:02:33,225] [INFO] [scheduler] [PID:17734] [TID:0x1513] Listening on 0.0.0.0:3306
+[2026-02-21 15:02:35,560] [INFO] [scheduler] [PID:56872] [TID:0x53ba] Processing batch BATCH-2BYZ18 — 6203 items queued
+[2026-02-21 15:02:37,456] [INFO] [scheduler] [PID:7575] [TID:0xc30f] Listening on 0.0.0.0:27017
+[2026-02-21 15:02:38,929] [CRITICAL] [scheduler] [PID:42372] [TID:0x1c9c] error: Failed to parse JSON payload — unexpected token at position 309
+[2026-02-21 15:02:42,655] [INFO] [scheduler] [PID:22193] [TID:0x7965] Incoming request: POST /api/v1/orders from 74.23.111.133
+[2026-02-21 15:02:43,766] [CRITICAL] [scheduler] [PID:39989] [TID:0x5250] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 15:02:47,144] [WARNING] [scheduler] [PID:53259] [TID:0xcfed] error: Disk space critically low on /dev/sda1 (99% used)
+[2026-02-21 15:02:50,619] [ERROR] [scheduler] [PID:51117] [TID:0xc20f] error: Rate limit exceeded for client IP 55.224.175.210 — 429 Too Many Requests
+[2026-02-21 15:02:54,637] [INFO] [scheduler] [PID:50332] [TID:0x5065] New client connection from 110.141.123.29:5432
+[2026-02-21 15:02:56,422] [CRITICAL] [scheduler] [PID:37405] [TID:0xf874] error: Disk space critically low on /dev/sda1 (90% used)
+[2026-02-21 15:03:00,434] [CRITICAL] [scheduler] [PID:29804] [TID:0x962d] error: Disk space critically low on /dev/sda1 (91% used)
+[2026-02-21 15:03:02,353] [INFO] [scheduler] [PID:7906] [TID:0x24a5] Incoming request: GET /api/v1/users from 37.30.170.72
+[2026-02-21 15:03:03,986] [INFO] [scheduler] [PID:36362] [TID:0xd1fd] Rotating log file — archiving upload.png
+[2026-02-21 15:03:08,739] [INFO] [scheduler] [PID:20395] [TID:0xcc79] Worker thread pool initialized with 4638 threads
+[2026-02-21 15:03:13,428] [DEBUG] [scheduler] [PID:17046] [TID:0x7c79] Garbage collection completed in 9544ms — freed 2760MB
+[2026-02-21 15:03:17,680] [INFO] [scheduler] [PID:36516] [TID:0xb248] New client connection from 32.29.178.26:6379
+[2026-02-21 15:03:20,823] [WARNING] [scheduler] [PID:20781] [TID:0x4853] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 15:03:21,720] [DEBUG] [scheduler] [PID:26848] [TID:0x87f7] Starting scheduled job: sync_inventory
+[2026-02-21 15:03:25,776] [DEBUG] [scheduler] [PID:57488] [TID:0xe16a] Listening on 0.0.0.0:9200
+[2026-02-21 15:03:27,698] [INFO] [scheduler] [PID:51946] [TID:0xcaf4] Listening on 0.0.0.0:8080
+[2026-02-21 15:03:32,626] [INFO] [scheduler] [PID:52557] [TID:0x7f94] Processing batch BATCH-ZZHM12 — 9476 items queued
+[2026-02-21 15:03:32,781] [WARNING] [scheduler] [PID:52302] [TID:0x5340] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 15:03:37,538] [DEBUG] [scheduler] [PID:21776] [TID:0x1edf] Heartbeat received from node node-12
+[2026-02-21 15:03:40,044] [INFO] [scheduler] [PID:36740] [TID:0x1ab5] Rotating log file — archiving data.csv
+[2026-02-21 15:03:43,145] [INFO] [scheduler] [PID:39387] [TID:0xa2c9] Loading configuration from /etc/app/config.yml
+[2026-02-21 15:03:44,020] [ERROR] [scheduler] [PID:27713] [TID:0xfcf4] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-21 15:03:47,921] [CRITICAL] [scheduler] [PID:44886] [TID:0xe70f] error: Max retry attempts (5) reached for queue message id=osac5f7uai
+[2026-02-21 15:03:50,738] [CRITICAL] [scheduler] [PID:52382] [TID:0xf3e4] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-21 15:03:54,902] [INFO] [scheduler] [PID:16655] [TID:0x17cf] New client connection from 31.187.204.109:8443
+[2026-02-21 15:03:58,091] [WARNING] [scheduler] [PID:22176] [TID:0xc6e9] error: Unable to write to file /var/log/app/upload.png — Permission denied
+[2026-02-21 15:03:59,361] [WARNING] [scheduler] [PID:21882] [TID:0xd903] error: Connection refused to database host 10.0.3.130:8080
+[2026-02-21 15:04:03,576] [DEBUG] [scheduler] [PID:56473] [TID:0x165b] Loading configuration from /etc/app/config.yml
+[2026-02-21 15:04:06,717] [CRITICAL] [scheduler] [PID:27356] [TID:0x6085] error: Connection refused to database host 10.0.3.216:6379
+[2026-02-21 15:04:11,246] [CRITICAL] [scheduler] [PID:11697] [TID:0x4a09] error: Memory allocation failed — OOM killer invoked for PID 37617
+[2026-02-21 15:04:14,338] [INFO] [scheduler] [PID:27119] [TID:0x5504] New client connection from 102.43.183.230:8443
+[2026-02-21 15:04:15,684] [INFO] [scheduler] [PID:15881] [TID:0x171b] Worker thread pool initialized with 7717 threads
+[2026-02-21 15:04:19,650] [ERROR] [scheduler] [PID:10137] [TID:0x44c5] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-21 15:04:24,594] [INFO] [scheduler] [PID:29459] [TID:0x7e4d] Garbage collection completed in 6063ms — freed 4059MB
+[2026-02-21 15:04:29,168] [ERROR] [scheduler] [PID:5783] [TID:0x1a56] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 15:04:30,602] [DEBUG] [scheduler] [PID:54503] [TID:0xad8b] Worker thread pool initialized with 7493 threads
+[2026-02-21 15:04:30,700] [CRITICAL] [scheduler] [PID:59398] [TID:0x56e3] error: Memory allocation failed — OOM killer invoked for PID 14896
+[2026-02-21 15:04:34,965] [INFO] [scheduler] [PID:23193] [TID:0x2ad9] Starting scheduled job: purge_cache
+[2026-02-21 15:04:35,131] [WARNING] [scheduler] [PID:64077] [TID:0x313b] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-21 15:04:38,460] [CRITICAL] [scheduler] [PID:21115] [TID:0xbd6f] error: Disk space critically low on /dev/sda1 (90% used)
+[2026-02-21 15:04:38,659] [CRITICAL] [scheduler] [PID:33160] [TID:0x3ae6] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-21 15:04:40,415] [INFO] [scheduler] [PID:38540] [TID:0x82f7] Incoming request: DELETE /api/v1/payments from 97.22.89.238
+[2026-02-21 15:04:44,624] [INFO] [scheduler] [PID:24394] [TID:0x8985] Garbage collection completed in 8856ms — freed 715MB
+[2026-02-21 15:04:48,328] [INFO] [scheduler] [PID:2443] [TID:0x45e5] Starting scheduled job: purge_cache
+[2026-02-21 15:04:49,683] [INFO] [scheduler] [PID:43061] [TID:0xaf86] Incoming request: PATCH /api/v1/payments from 160.161.25.253
+[2026-02-21 15:04:53,206] [ERROR] [scheduler] [PID:54603] [TID:0x1322] error: Failed to parse JSON payload — unexpected token at position 224
+[2026-02-21 15:04:55,839] [DEBUG] [scheduler] [PID:23375] [TID:0xcb6f] Garbage collection completed in 1165ms — freed 534MB
+[2026-02-21 15:04:56,934] [ERROR] [scheduler] [PID:28943] [TID:0xb589] error: Unable to write to file /var/log/app/upload.png — Permission denied

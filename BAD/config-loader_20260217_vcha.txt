@@ -1,0 +1,94 @@
+[2026-02-23 01:00:23,654] [CRITICAL] [scheduler] [PID:64946] [TID:0x3864] exception: IndexOutOfBoundsException — tried to access index 29 of array with length 4
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:117)
+    at java.base/java.lang.Thread.run(Thread.java:815)
+[2026-02-23 01:00:25,153] [DEBUG] [scheduler] [PID:19008] [TID:0xc65e] Loading configuration from /etc/app/config.yml
+[2026-02-23 01:00:27,773] [CRITICAL] [scheduler] [PID:16219] [TID:0xf3ff] exception: SocketTimeoutException after 8459ms waiting on port 27017
+[2026-02-23 01:00:31,773] [CRITICAL] [scheduler] [PID:16707] [TID:0xd574] exception: IllegalStateException — cannot modify resource after finalization
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:119)
+    at java.base/java.lang.Thread.run(Thread.java:891)
+[2026-02-23 01:00:32,105] [INFO] [scheduler] [PID:51391] [TID:0xc097] Rotating log file — archiving upload.png
+[2026-02-23 01:00:36,124] [INFO] [scheduler] [PID:23183] [TID:0x9dd3] New client connection from 30.255.122.9:27017
+[2026-02-23 01:00:39,324] [CRITICAL] [scheduler] [PID:19403] [TID:0xa014] exception: ClassCastException — cannot cast Integer to UserDTO
+[2026-02-23 01:00:40,936] [INFO] [scheduler] [PID:45781] [TID:0x1a37] Heartbeat received from node node-12
+[2026-02-23 01:00:42,144] [INFO] [scheduler] [PID:5831] [TID:0x3a22] Listening on 0.0.0.0:9200
+[2026-02-23 01:00:43,078] [INFO] [scheduler] [PID:36514] [TID:0x10d0] Garbage collection completed in 9984ms — freed 2293MB
+[2026-02-23 01:00:43,109] [INFO] [scheduler] [PID:7244] [TID:0x8d31] Garbage collection completed in 512ms — freed 2735MB
+[2026-02-23 01:00:45,336] [INFO] [scheduler] [PID:46268] [TID:0x54df] Worker thread pool initialized with 6608 threads
+[2026-02-23 01:00:50,053] [INFO] [scheduler] [PID:54374] [TID:0xa12b] New client connection from 84.39.142.210:8443
+[2026-02-23 01:00:52,670] [INFO] [scheduler] [PID:39044] [TID:0xfdd5] Starting scheduled job: purge_cache
+[2026-02-23 01:00:53,968] [CRITICAL] [scheduler] [PID:22044] [TID:0x724f] exception: IndexOutOfBoundsException — tried to access index 73 of array with length 1
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:161)
+    at java.base/java.lang.Thread.run(Thread.java:820)
+[2026-02-23 01:00:55,723] [CRITICAL] [scheduler] [PID:43373] [TID:0x6411] exception: ClassCastException — cannot cast Integer to List
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:157)
+    at java.base/java.lang.Thread.run(Thread.java:890)
+[2026-02-23 01:00:56,085] [INFO] [scheduler] [PID:27148] [TID:0xb1a8] Loading configuration from /etc/app/config.yml
+[2026-02-23 01:00:58,856] [CRITICAL] [scheduler] [PID:16843] [TID:0x6341] exception: IndexOutOfBoundsException — tried to access index 66 of array with length 2
+[2026-02-23 01:01:01,186] [INFO] [scheduler] [PID:56232] [TID:0x6222] Heartbeat received from node node-04
+[2026-02-23 01:01:04,678] [INFO] [scheduler] [PID:65258] [TID:0x8be2] Incoming request: GET /api/v1/orders from 24.215.133.28
+[2026-02-23 01:01:08,489] [CRITICAL] [scheduler] [PID:28928] [TID:0x127d] exception: StackOverflowError in recursive call at depth 1123
+[2026-02-23 01:01:12,802] [INFO] [scheduler] [PID:14700] [TID:0x9962] Rotating log file — archiving report.pdf
+[2026-02-23 01:01:17,506] [CRITICAL] [scheduler] [PID:22994] [TID:0xcfd8] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:65)
+    at java.base/java.lang.Thread.run(Thread.java:849)
+[2026-02-23 01:01:21,546] [INFO] [scheduler] [PID:10683] [TID:0xa379] Heartbeat received from node node-03
+[2026-02-23 01:01:25,873] [CRITICAL] [scheduler] [PID:60687] [TID:0x3755] exception: ClassCastException — cannot cast String to ResponseEntity
+[2026-02-23 01:01:26,460] [INFO] [scheduler] [PID:32486] [TID:0x4bc2] Garbage collection completed in 6592ms — freed 1900MB
+[2026-02-23 01:01:30,997] [INFO] [scheduler] [PID:61680] [TID:0x4f29] Listening on 0.0.0.0:9200
+[2026-02-23 01:01:34,985] [DEBUG] [scheduler] [PID:18437] [TID:0x1eb0] Starting scheduled job: purge_cache
+[2026-02-23 01:01:36,722] [DEBUG] [scheduler] [PID:13453] [TID:0x520f] Loading configuration from /etc/app/config.yml
+[2026-02-23 01:01:40,178] [CRITICAL] [scheduler] [PID:64549] [TID:0x1cb1] exception: OutOfMemoryError — Java heap space exceeded (2069MB allocated)
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:178)
+    at java.base/java.lang.Thread.run(Thread.java:899)
+[2026-02-23 01:01:42,370] [DEBUG] [scheduler] [PID:24365] [TID:0xa0b2] Heartbeat received from node node-05
+[2026-02-23 01:01:47,116] [CRITICAL] [scheduler] [PID:1067] [TID:0xf7d8] exception: SerializationException — unable to deserialize message from topic 'user-updates'
+[2026-02-23 01:01:51,202] [DEBUG] [scheduler] [PID:49000] [TID:0x25f7] Loading configuration from /etc/app/config.yml
+[2026-02-23 01:01:55,947] [INFO] [scheduler] [PID:47562] [TID:0xff95] Incoming request: POST /auth/token from 156.91.215.121
+[2026-02-23 01:02:00,386] [CRITICAL] [scheduler] [PID:56095] [TID:0xb56e] exception: ArithmeticException — division by zero in module billing.calculator
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:139)
+    at java.base/java.lang.Thread.run(Thread.java:824)
+[2026-02-23 01:02:04,587] [INFO] [scheduler] [PID:43804] [TID:0x9853] Heartbeat received from node node-09
+[2026-02-23 01:02:07,441] [INFO] [scheduler] [PID:62139] [TID:0xcb1b] Worker thread pool initialized with 2888 threads
+[2026-02-23 01:02:10,660] [INFO] [scheduler] [PID:18589] [TID:0x7ae3] Listening on 0.0.0.0:9200
+[2026-02-23 01:02:13,389] [CRITICAL] [scheduler] [PID:16645] [TID:0xf292] exception: IndexOutOfBoundsException — tried to access index 14 of array with length 1
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:136)
+    at java.base/java.lang.Thread.run(Thread.java:881)
+[2026-02-23 01:02:17,716] [INFO] [scheduler] [PID:60989] [TID:0x447c] Rotating log file — archiving report.pdf
+[2026-02-23 01:02:20,242] [DEBUG] [scheduler] [PID:22160] [TID:0x4ab9] Starting scheduled job: generate_reports
+[2026-02-23 01:02:22,285] [CRITICAL] [scheduler] [PID:46593] [TID:0x12b7] exception: SocketTimeoutException after 1973ms waiting on port 3306
+[2026-02-23 01:02:25,043] [DEBUG] [scheduler] [PID:21285] [TID:0xa903] Incoming request: DELETE /api/v1/users from 51.109.21.142
+[2026-02-23 01:02:28,181] [INFO] [scheduler] [PID:43064] [TID:0x8f49] Rotating log file — archiving report.pdf
+[2026-02-23 01:02:31,500] [INFO] [scheduler] [PID:59889] [TID:0x2e06] Worker thread pool initialized with 6989 threads
+[2026-02-23 01:02:35,667] [CRITICAL] [scheduler] [PID:44550] [TID:0xaa81] exception: SerializationException — unable to deserialize message from topic 'events'
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:153)
+    at java.base/java.lang.Thread.run(Thread.java:817)
+[2026-02-23 01:02:35,954] [CRITICAL] [scheduler] [PID:51940] [TID:0x386a] exception: NullPointerException at com.app.service.UserManager.getProfile(UserManager.java:940)
+[2026-02-23 01:02:39,746] [CRITICAL] [scheduler] [PID:46032] [TID:0xa173] exception: ConcurrentModificationException on HashMap during iteration
+[2026-02-23 01:02:43,877] [DEBUG] [scheduler] [PID:7193] [TID:0x1a35] Starting scheduled job: purge_cache
+[2026-02-23 01:02:44,716] [INFO] [scheduler] [PID:27320] [TID:0x40a5] Garbage collection completed in 2004ms — freed 1497MB
+[2026-02-23 01:02:47,388] [INFO] [scheduler] [PID:13347] [TID:0x13a9] New client connection from 97.24.213.137:27017
+[2026-02-23 01:02:48,133] [INFO] [scheduler] [PID:30592] [TID:0x214e] Garbage collection completed in 2911ms — freed 3513MB
+[2026-02-23 01:02:48,886] [INFO] [scheduler] [PID:50996] [TID:0xe1be] Garbage collection completed in 7587ms — freed 2604MB
+[2026-02-23 01:02:50,400] [CRITICAL] [scheduler] [PID:52545] [TID:0xd326] exception: SerializationException — unable to deserialize message from topic 'events'
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:243)
+    at java.base/java.lang.Thread.run(Thread.java:833)
+[2026-02-23 01:02:52,242] [CRITICAL] [scheduler] [PID:13727] [TID:0xa373] exception: StackOverflowError in recursive call at depth 2454
+[2026-02-23 01:02:54,103] [INFO] [scheduler] [PID:37322] [TID:0xb38f] Loading configuration from /etc/app/config.yml
+[2026-02-23 01:02:58,715] [CRITICAL] [scheduler] [PID:17262] [TID:0x60e9] exception: SocketTimeoutException after 381ms waiting on port 27017
+[2026-02-23 01:02:59,435] [CRITICAL] [scheduler] [PID:1948] [TID:0xd39a] exception: NullPointerException at com.app.service.UserManager.getProfile(UserManager.java:475)
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:76)
+    at java.base/java.lang.Thread.run(Thread.java:806)
+[2026-02-23 01:03:00,657] [INFO] [scheduler] [PID:12058] [TID:0x1e8e] Heartbeat received from node node-09
+[2026-02-23 01:03:03,079] [INFO] [scheduler] [PID:25983] [TID:0x2a76] Loading configuration from /etc/app/config.yml
+[2026-02-23 01:03:04,984] [INFO] [scheduler] [PID:24938] [TID:0xaec2] Listening on 0.0.0.0:9200

@@ -1,0 +1,74 @@
+[2026-02-21 18:00:27,722] [DEBUG] [session-manager] [PID:50596] [TID:0xaf11] Loading configuration from /etc/app/config.yml
+[2026-02-21 18:00:29,995] [INFO] [session-manager] [PID:60509] [TID:0xaa0a] Starting scheduled job: purge_cache
+[2026-02-21 18:00:33,582] [INFO] [session-manager] [PID:4332] [TID:0xf493] Rotating log file — archiving backup.tar.gz
+[2026-02-21 18:00:34,179] [INFO] [session-manager] [PID:30030] [TID:0x861c] Loading configuration from /etc/app/config.yml
+[2026-02-21 18:00:36,004] [INFO] [session-manager] [PID:5345] [TID:0x39c6] Garbage collection completed in 9794ms — freed 1048MB
+[2026-02-21 18:00:36,566] [ERROR] [session-manager] [PID:10811] [TID:0xe2a0] error: Disk space critically low on /dev/sda1 (98% used)
+[2026-02-21 18:00:37,047] [INFO] [session-manager] [PID:45283] [TID:0xa2d0] Heartbeat received from node node-01
+[2026-02-21 18:00:37,834] [DEBUG] [session-manager] [PID:6017] [TID:0xb3d8] Listening on 0.0.0.0:9200
+[2026-02-21 18:00:41,057] [INFO] [session-manager] [PID:9788] [TID:0x6bf0] Processing batch BATCH-BQ4H1P — 2727 items queued
+[2026-02-21 18:00:44,386] [INFO] [session-manager] [PID:51013] [TID:0xdd66] Garbage collection completed in 6029ms — freed 4038MB
+[2026-02-21 18:00:44,694] [DEBUG] [session-manager] [PID:34355] [TID:0x31df] Incoming request: GET /health from 155.91.203.129
+[2026-02-21 18:00:47,407] [INFO] [session-manager] [PID:27360] [TID:0xfa22] Starting scheduled job: cleanup_expired_sessions
+[2026-02-21 18:00:48,033] [CRITICAL] [session-manager] [PID:61569] [TID:0xdd40] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-21 18:00:49,951] [INFO] [session-manager] [PID:9607] [TID:0x83d7] Processing batch BATCH-R2HBO9 — 9465 items queued
+[2026-02-21 18:00:50,880] [INFO] [session-manager] [PID:62901] [TID:0x1250] Listening on 0.0.0.0:5432
+[2026-02-21 18:00:51,196] [DEBUG] [session-manager] [PID:36604] [TID:0xde81] Rotating log file — archiving upload.png
+[2026-02-21 18:00:51,416] [INFO] [session-manager] [PID:41972] [TID:0x7670] Starting scheduled job: purge_cache
+[2026-02-21 18:00:51,887] [INFO] [session-manager] [PID:36678] [TID:0x8453] Incoming request: GET /api/v1/orders from 156.19.61.187
+[2026-02-21 18:00:56,667] [WARNING] [session-manager] [PID:11270] [TID:0x9cc3] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 18:00:56,818] [WARNING] [session-manager] [PID:55189] [TID:0x13b5] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 18:00:57,887] [INFO] [session-manager] [PID:28964] [TID:0xfa45] Processing batch BATCH-SRWXAQ — 4920 items queued
+[2026-02-21 18:00:59,789] [INFO] [session-manager] [PID:52089] [TID:0x16a3] Rotating log file — archiving backup.tar.gz
+[2026-02-21 18:01:03,326] [DEBUG] [session-manager] [PID:37765] [TID:0xe94b] Rotating log file — archiving config.yml
+[2026-02-21 18:01:04,649] [CRITICAL] [session-manager] [PID:31800] [TID:0xd164] error: Disk space critically low on /dev/sda1 (91% used)
+[2026-02-21 18:01:07,407] [DEBUG] [session-manager] [PID:46565] [TID:0x5cc0] Heartbeat received from node node-07
+[2026-02-21 18:01:10,069] [DEBUG] [session-manager] [PID:47849] [TID:0x28aa] Worker thread pool initialized with 3745 threads
+[2026-02-21 18:01:12,794] [INFO] [session-manager] [PID:33300] [TID:0xf4e2] New client connection from 100.220.158.37:3306
+[2026-02-21 18:01:14,026] [INFO] [session-manager] [PID:11730] [TID:0xfed9] Processing batch BATCH-R9CNZG — 7090 items queued
+[2026-02-21 18:01:17,622] [INFO] [session-manager] [PID:62177] [TID:0xbc4e] Rotating log file — archiving report.pdf
+[2026-02-21 18:01:21,023] [INFO] [session-manager] [PID:57795] [TID:0xadf1] Incoming request: POST /api/v1/payments from 69.16.128.180
+[2026-02-21 18:01:24,681] [INFO] [session-manager] [PID:23661] [TID:0x8698] Starting scheduled job: generate_reports
+[2026-02-21 18:01:27,655] [ERROR] [session-manager] [PID:62046] [TID:0x2093] error: DNS resolution failed for host queue.internal
+[2026-02-21 18:01:31,547] [INFO] [session-manager] [PID:22943] [TID:0x6a34] Garbage collection completed in 8871ms — freed 1898MB
+[2026-02-21 18:01:33,600] [DEBUG] [session-manager] [PID:59537] [TID:0x257a] Listening on 0.0.0.0:3306
+[2026-02-21 18:01:35,053] [INFO] [session-manager] [PID:21128] [TID:0xb88e] Garbage collection completed in 9990ms — freed 2621MB
+[2026-02-21 18:01:35,973] [DEBUG] [session-manager] [PID:56891] [TID:0x254f] Starting scheduled job: generate_reports
+[2026-02-21 18:01:36,055] [WARNING] [session-manager] [PID:54579] [TID:0x47d0] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 18:01:40,908] [WARNING] [session-manager] [PID:42697] [TID:0x27dc] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 18:01:42,907] [ERROR] [session-manager] [PID:52625] [TID:0xe0fa] error: Disk space critically low on /dev/sda1 (99% used)
+[2026-02-21 18:01:44,524] [ERROR] [session-manager] [PID:38152] [TID:0xa298] error: Disk space critically low on /dev/sda1 (98% used)
+[2026-02-21 18:01:46,746] [INFO] [session-manager] [PID:33570] [TID:0xa1e1] Processing batch BATCH-C4HUU3 — 8767 items queued
+[2026-02-21 18:01:51,046] [INFO] [session-manager] [PID:63823] [TID:0x31e3] Rotating log file — archiving report.pdf
+[2026-02-21 18:01:54,912] [WARNING] [session-manager] [PID:12175] [TID:0x3eb8] error: Rate limit exceeded for client IP 50.51.136.195 — 429 Too Many Requests
+[2026-02-21 18:01:56,479] [WARNING] [session-manager] [PID:1187] [TID:0x4973] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-21 18:02:00,716] [WARNING] [session-manager] [PID:11740] [TID:0x8bea] error: Authentication failed for user_id=gu1dh3 — invalid credentials
+[2026-02-21 18:02:04,170] [INFO] [session-manager] [PID:20083] [TID:0x9bfa] Processing batch BATCH-D9L7E1 — 5908 items queued
+[2026-02-21 18:02:04,424] [INFO] [session-manager] [PID:46571] [TID:0x23e5] Processing batch BATCH-S0EBE8 — 7749 items queued
+[2026-02-21 18:02:06,490] [INFO] [session-manager] [PID:45795] [TID:0xe3fa] Processing batch BATCH-LG3KK6 — 5936 items queued
+[2026-02-21 18:02:10,274] [INFO] [session-manager] [PID:52709] [TID:0x5d36] Worker thread pool initialized with 6195 threads
+[2026-02-21 18:02:14,952] [INFO] [session-manager] [PID:39317] [TID:0x3066] Loading configuration from /etc/app/config.yml
+[2026-02-21 18:02:19,247] [DEBUG] [session-manager] [PID:63153] [TID:0xe847] Garbage collection completed in 7918ms — freed 501MB
+[2026-02-21 18:02:21,051] [CRITICAL] [session-manager] [PID:39659] [TID:0xa43e] error: Connection refused to database host 10.0.3.215:6379
+[2026-02-21 18:02:23,377] [INFO] [session-manager] [PID:25107] [TID:0x7984] Processing batch BATCH-O59PRL — 9607 items queued
+[2026-02-21 18:02:26,841] [ERROR] [session-manager] [PID:43211] [TID:0xf944] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-21 18:02:30,665] [INFO] [session-manager] [PID:46037] [TID:0xc5d3] Incoming request: PATCH /health from 109.12.61.50
+[2026-02-21 18:02:31,421] [ERROR] [session-manager] [PID:27483] [TID:0xf7ad] error: DNS resolution failed for host cache-01.internal
+[2026-02-21 18:02:34,334] [CRITICAL] [session-manager] [PID:29847] [TID:0xfe47] error: Unable to write to file /var/log/app/backup.tar.gz — Permission denied
+[2026-02-21 18:02:36,880] [ERROR] [session-manager] [PID:39673] [TID:0x2a93] error: Rate limit exceeded for client IP 102.244.107.118 — 429 Too Many Requests
+[2026-02-21 18:02:38,485] [INFO] [session-manager] [PID:15761] [TID:0xdc64] Processing batch BATCH-BL1N6R — 7290 items queued
+[2026-02-21 18:02:40,394] [WARNING] [session-manager] [PID:59055] [TID:0x68e6] error: Failed to parse JSON payload — unexpected token at position 214
+[2026-02-21 18:02:41,687] [INFO] [session-manager] [PID:5060] [TID:0xa63c] Loading configuration from /etc/app/config.yml
+[2026-02-21 18:02:43,447] [WARNING] [session-manager] [PID:32811] [TID:0xc67e] error: Max retry attempts (5) reached for queue message id=dzp12h91wm
+[2026-02-21 18:02:46,326] [DEBUG] [session-manager] [PID:12300] [TID:0x8d61] Processing batch BATCH-PRZM44 — 3174 items queued
+[2026-02-21 18:02:51,094] [INFO] [session-manager] [PID:51993] [TID:0x7478] Loading configuration from /etc/app/config.yml
+[2026-02-21 18:02:55,613] [ERROR] [session-manager] [PID:14771] [TID:0xb22a] error: Failed to parse JSON payload — unexpected token at position 189
+[2026-02-21 18:02:58,846] [INFO] [session-manager] [PID:55383] [TID:0x74d9] Starting scheduled job: generate_reports
+[2026-02-21 18:02:59,852] [ERROR] [session-manager] [PID:41268] [TID:0x7fd8] error: Unable to write to file /var/log/app/upload.png — Permission denied
+[2026-02-21 18:03:01,511] [DEBUG] [session-manager] [PID:28420] [TID:0x38e2] Garbage collection completed in 4239ms — freed 2132MB
+[2026-02-21 18:03:03,465] [CRITICAL] [session-manager] [PID:65225] [TID:0xcb49] error: Max retry attempts (5) reached for queue message id=fkqn3tznuc
+[2026-02-21 18:03:07,673] [WARNING] [session-manager] [PID:20584] [TID:0x7d6b] error: Authentication failed for user_id=x300en — invalid credentials
+[2026-02-21 18:03:10,294] [ERROR] [session-manager] [PID:20479] [TID:0x9c73] error: DNS resolution failed for host queue.internal
+[2026-02-21 18:03:12,085] [CRITICAL] [session-manager] [PID:12469] [TID:0x97f0] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 18:03:13,144] [INFO] [session-manager] [PID:21339] [TID:0x41d8] Processing batch BATCH-0PGA96 — 1574 items queued
+[2026-02-21 18:03:15,044] [INFO] [session-manager] [PID:44220] [TID:0x835f] Processing batch BATCH-FZWY2J — 9752 items queued

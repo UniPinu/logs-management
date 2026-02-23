@@ -1,0 +1,151 @@
+[2026-02-21 16:00:26,728] [CRITICAL] [scheduler] [PID:61955] [TID:0xee54] exception: ConnectionPoolExhaustedException — all 200 connections in use
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:203)
+    at java.base/java.lang.Thread.run(Thread.java:836)
+[2026-02-21 16:00:27,864] [CRITICAL] [scheduler] [PID:27740] [TID:0x2c29] exception: ConcurrentModificationException on HashMap during iteration
+[2026-02-21 16:00:28,184] [CRITICAL] [scheduler] [PID:15049] [TID:0x2103] exception: FileNotFoundException — /opt/app/config/upload.png does not exist
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:159)
+    at java.base/java.lang.Thread.run(Thread.java:862)
+[2026-02-21 16:00:30,701] [INFO] [scheduler] [PID:49214] [TID:0xf762] Processing batch BATCH-9MH67O — 485 items queued
+[2026-02-21 16:00:33,322] [CRITICAL] [scheduler] [PID:65425] [TID:0x8834] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:298)
+    at java.base/java.lang.Thread.run(Thread.java:865)
+[2026-02-21 16:00:34,162] [INFO] [scheduler] [PID:43728] [TID:0xe7dc] New client connection from 113.204.232.152:3306
+[2026-02-21 16:00:36,106] [CRITICAL] [scheduler] [PID:6596] [TID:0xa0dd] exception: SerializationException — unable to deserialize message from topic 'user-updates'
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:209)
+    at java.base/java.lang.Thread.run(Thread.java:847)
+[2026-02-21 16:00:36,870] [INFO] [scheduler] [PID:1699] [TID:0x8b46] Rotating log file — archiving data.csv
+[2026-02-21 16:00:39,974] [INFO] [scheduler] [PID:55886] [TID:0xf589] Heartbeat received from node node-01
+[2026-02-21 16:00:42,989] [INFO] [scheduler] [PID:39223] [TID:0x80f8] New client connection from 56.116.34.28:6379
+[2026-02-21 16:00:44,252] [CRITICAL] [scheduler] [PID:35627] [TID:0x1ad6] exception: SerializationException — unable to deserialize message from topic 'events'
+[2026-02-21 16:00:48,307] [CRITICAL] [scheduler] [PID:2505] [TID:0xcada] exception: IndexOutOfBoundsException — tried to access index 26 of array with length 1
+[2026-02-21 16:00:53,305] [CRITICAL] [scheduler] [PID:55552] [TID:0xe343] exception: IllegalStateException — cannot modify resource after finalization
+[2026-02-21 16:00:55,559] [CRITICAL] [scheduler] [PID:25147] [TID:0xe3f8] exception: StackOverflowError in recursive call at depth 3293
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:277)
+    at java.base/java.lang.Thread.run(Thread.java:867)
+[2026-02-21 16:00:59,386] [INFO] [scheduler] [PID:47413] [TID:0xa1af] Listening on 0.0.0.0:9200
+[2026-02-21 16:01:03,138] [INFO] [scheduler] [PID:49208] [TID:0x4596] Processing batch BATCH-MGKGJU — 3059 items queued
+[2026-02-21 16:01:06,765] [CRITICAL] [scheduler] [PID:49972] [TID:0x8876] exception: ArithmeticException — division by zero in module billing.calculator
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:283)
+    at java.base/java.lang.Thread.run(Thread.java:863)
+[2026-02-21 16:01:09,045] [CRITICAL] [scheduler] [PID:52822] [TID:0xb255] exception: FileNotFoundException — /opt/app/config/config.yml does not exist
+[2026-02-21 16:01:09,761] [CRITICAL] [scheduler] [PID:51367] [TID:0x4872] exception: OutOfMemoryError — Java heap space exceeded (3811MB allocated)
+[2026-02-21 16:01:14,023] [CRITICAL] [scheduler] [PID:57732] [TID:0x2d21] exception: ConnectionPoolExhaustedException — all 100 connections in use
+[2026-02-21 16:01:14,564] [CRITICAL] [scheduler] [PID:7839] [TID:0xf344] exception: FileNotFoundException — /opt/app/config/config.yml does not exist
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:235)
+    at java.base/java.lang.Thread.run(Thread.java:843)
+[2026-02-21 16:01:19,375] [INFO] [scheduler] [PID:60854] [TID:0x9af7] Listening on 0.0.0.0:9200
+[2026-02-21 16:01:22,451] [CRITICAL] [scheduler] [PID:49243] [TID:0xb716] exception: ClassCastException — cannot cast String to UserDTO
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:284)
+    at java.base/java.lang.Thread.run(Thread.java:812)
+[2026-02-21 16:01:25,884] [INFO] [scheduler] [PID:12841] [TID:0x9f9a] Incoming request: POST /api/v1/orders from 101.106.72.133
+[2026-02-21 16:01:29,842] [INFO] [scheduler] [PID:32120] [TID:0x19fd] Listening on 0.0.0.0:9200
+[2026-02-21 16:01:30,146] [INFO] [scheduler] [PID:51319] [TID:0xf833] Loading configuration from /etc/app/config.yml
+[2026-02-21 16:01:31,704] [DEBUG] [scheduler] [PID:43658] [TID:0xa680] Worker thread pool initialized with 2995 threads
+[2026-02-21 16:01:33,880] [INFO] [scheduler] [PID:23108] [TID:0x8942] New client connection from 114.29.196.13:9200
+[2026-02-21 16:01:38,724] [INFO] [scheduler] [PID:51483] [TID:0xd9ff] Loading configuration from /etc/app/config.yml
+[2026-02-21 16:01:43,505] [CRITICAL] [scheduler] [PID:19228] [TID:0x8766] exception: ConcurrentModificationException on HashMap during iteration
+[2026-02-21 16:01:45,328] [INFO] [scheduler] [PID:27157] [TID:0xc43a] Garbage collection completed in 9102ms — freed 2788MB
+[2026-02-21 16:01:50,106] [INFO] [scheduler] [PID:39542] [TID:0xa981] Heartbeat received from node node-01
+[2026-02-21 16:01:54,548] [CRITICAL] [scheduler] [PID:4429] [TID:0xef97] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:269)
+    at java.base/java.lang.Thread.run(Thread.java:889)
+[2026-02-21 16:01:56,526] [CRITICAL] [scheduler] [PID:35115] [TID:0xb5a0] exception: IllegalStateException — cannot modify resource after finalization
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:110)
+    at java.base/java.lang.Thread.run(Thread.java:874)
+[2026-02-21 16:01:59,350] [CRITICAL] [scheduler] [PID:61022] [TID:0xfd21] exception: SerializationException — unable to deserialize message from topic 'events'
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:95)
+    at java.base/java.lang.Thread.run(Thread.java:862)
+[2026-02-21 16:02:01,693] [CRITICAL] [scheduler] [PID:54095] [TID:0x9459] exception: FileNotFoundException — /opt/app/config/config.yml does not exist
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:113)
+    at java.base/java.lang.Thread.run(Thread.java:887)
+[2026-02-21 16:02:06,280] [DEBUG] [scheduler] [PID:31421] [TID:0x2940] Garbage collection completed in 319ms — freed 645MB
+[2026-02-21 16:02:06,833] [INFO] [scheduler] [PID:55325] [TID:0xf031] Starting scheduled job: purge_cache
+[2026-02-21 16:02:09,413] [INFO] [scheduler] [PID:10532] [TID:0xe0dc] Garbage collection completed in 6133ms — freed 4082MB
+[2026-02-21 16:02:10,604] [INFO] [scheduler] [PID:63794] [TID:0xf7e8] Listening on 0.0.0.0:3306
+[2026-02-21 16:02:14,722] [INFO] [scheduler] [PID:62320] [TID:0x97ce] New client connection from 93.80.138.92:3306
+[2026-02-21 16:02:17,881] [INFO] [scheduler] [PID:26779] [TID:0xcce3] Processing batch BATCH-0RYWI0 — 8465 items queued
+[2026-02-21 16:02:18,876] [CRITICAL] [scheduler] [PID:12462] [TID:0xf54c] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:278)
+    at java.base/java.lang.Thread.run(Thread.java:855)
+[2026-02-21 16:02:20,560] [INFO] [scheduler] [PID:43520] [TID:0xfaaf] Starting scheduled job: sync_inventory
+[2026-02-21 16:02:23,057] [INFO] [scheduler] [PID:42139] [TID:0x222c] Rotating log file — archiving upload.png
+[2026-02-21 16:02:27,686] [INFO] [scheduler] [PID:23853] [TID:0xcbd0] Garbage collection completed in 718ms — freed 4044MB
+[2026-02-21 16:02:29,333] [INFO] [scheduler] [PID:20406] [TID:0x863c] Garbage collection completed in 8392ms — freed 731MB
+[2026-02-21 16:02:30,215] [INFO] [scheduler] [PID:39372] [TID:0x7c80] Garbage collection completed in 1329ms — freed 970MB
+[2026-02-21 16:02:32,245] [DEBUG] [scheduler] [PID:22072] [TID:0xb7da] Incoming request: PATCH /health from 100.247.219.12
+[2026-02-21 16:02:36,541] [INFO] [scheduler] [PID:52739] [TID:0x9a5c] Worker thread pool initialized with 8160 threads
+[2026-02-21 16:02:37,552] [INFO] [scheduler] [PID:53623] [TID:0xfb27] Listening on 0.0.0.0:9200
+[2026-02-21 16:02:40,045] [INFO] [scheduler] [PID:24940] [TID:0xe18c] Worker thread pool initialized with 9690 threads
+[2026-02-21 16:02:41,789] [CRITICAL] [scheduler] [PID:62349] [TID:0x179b] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:93)
+    at java.base/java.lang.Thread.run(Thread.java:823)
+[2026-02-21 16:02:44,232] [CRITICAL] [scheduler] [PID:27762] [TID:0x1003] exception: SocketTimeoutException after 6072ms waiting on port 27017
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:211)
+    at java.base/java.lang.Thread.run(Thread.java:821)
+[2026-02-21 16:02:44,604] [CRITICAL] [scheduler] [PID:1779] [TID:0x5a57] exception: ConcurrentModificationException on HashMap during iteration
+    at com.app.internal.Service.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:238)
+    at java.base/java.lang.Thread.run(Thread.java:898)
+[2026-02-21 16:02:45,527] [CRITICAL] [scheduler] [PID:52199] [TID:0x6b53] exception: ArithmeticException — division by zero in module billing.calculator
+[2026-02-21 16:02:46,443] [CRITICAL] [scheduler] [PID:44360] [TID:0xd739] exception: IndexOutOfBoundsException — tried to access index 27 of array with length 4
+    at com.app.internal.Processor.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:291)
+    at java.base/java.lang.Thread.run(Thread.java:866)
+[2026-02-21 16:02:51,418] [CRITICAL] [scheduler] [PID:36839] [TID:0x6eca] exception: StackOverflowError in recursive call at depth 1194
+[2026-02-21 16:02:55,982] [INFO] [scheduler] [PID:3093] [TID:0x9923] Rotating log file — archiving upload.png
+[2026-02-21 16:02:57,651] [DEBUG] [scheduler] [PID:54416] [TID:0xfeaa] New client connection from 21.11.67.156:27017
+[2026-02-21 16:03:00,595] [INFO] [scheduler] [PID:53928] [TID:0x7cbc] Starting scheduled job: sync_inventory
+[2026-02-21 16:03:02,070] [INFO] [scheduler] [PID:51504] [TID:0x5d6b] Loading configuration from /etc/app/config.yml
+[2026-02-21 16:03:02,828] [CRITICAL] [scheduler] [PID:30099] [TID:0x32e7] exception: OutOfMemoryError — Java heap space exceeded (1854MB allocated)
+[2026-02-21 16:03:05,708] [DEBUG] [scheduler] [PID:37210] [TID:0x5015] Incoming request: GET /api/v1/payments from 117.72.93.13
+[2026-02-21 16:03:07,848] [INFO] [scheduler] [PID:18070] [TID:0x6dde] Starting scheduled job: purge_cache
+[2026-02-21 16:03:07,899] [INFO] [scheduler] [PID:42342] [TID:0x2ee9] Loading configuration from /etc/app/config.yml
+[2026-02-21 16:03:09,800] [CRITICAL] [scheduler] [PID:64810] [TID:0x1d52] exception: OutOfMemoryError — Java heap space exceeded (3276MB allocated)
+[2026-02-21 16:03:12,241] [INFO] [scheduler] [PID:12965] [TID:0x5fc1] Starting scheduled job: purge_cache
+[2026-02-21 16:03:13,077] [INFO] [scheduler] [PID:60457] [TID:0xcc2a] Rotating log file — archiving upload.png
+[2026-02-21 16:03:17,486] [DEBUG] [scheduler] [PID:10729] [TID:0xe45b] Processing batch BATCH-W66MD9 — 2207 items queued
+[2026-02-21 16:03:19,777] [INFO] [scheduler] [PID:46396] [TID:0x5684] Rotating log file — archiving config.yml
+[2026-02-21 16:03:23,919] [CRITICAL] [scheduler] [PID:49039] [TID:0x5eea] exception: SerializationException — unable to deserialize message from topic 'events'
+[2026-02-21 16:03:26,565] [INFO] [scheduler] [PID:3646] [TID:0xda3c] Rotating log file — archiving config.yml
+[2026-02-21 16:03:29,741] [CRITICAL] [scheduler] [PID:53629] [TID:0x28f7] exception: IllegalStateException — cannot modify resource after finalization
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:160)
+    at java.base/java.lang.Thread.run(Thread.java:870)
+[2026-02-21 16:03:30,463] [INFO] [scheduler] [PID:23803] [TID:0x40f3] Rotating log file — archiving backup.tar.gz
+[2026-02-21 16:03:32,834] [CRITICAL] [scheduler] [PID:45126] [TID:0x7d98] exception: OutOfMemoryError — Java heap space exceeded (870MB allocated)
+[2026-02-21 16:03:37,534] [DEBUG] [scheduler] [PID:50744] [TID:0x3502] Garbage collection completed in 4091ms — freed 2686MB
+[2026-02-21 16:03:39,395] [INFO] [scheduler] [PID:38964] [TID:0x2efe] Starting scheduled job: purge_cache
+[2026-02-21 16:03:39,966] [INFO] [scheduler] [PID:21614] [TID:0x30b6] Garbage collection completed in 2117ms — freed 3440MB
+[2026-02-21 16:03:42,244] [CRITICAL] [scheduler] [PID:1069] [TID:0x1c3c] exception: StackOverflowError in recursive call at depth 4147
+[2026-02-21 16:03:44,388] [INFO] [scheduler] [PID:46638] [TID:0xe8ce] Listening on 0.0.0.0:3306
+[2026-02-21 16:03:47,404] [INFO] [scheduler] [PID:61042] [TID:0x1668] Heartbeat received from node node-03
+[2026-02-21 16:03:51,317] [INFO] [scheduler] [PID:51815] [TID:0x485a] Worker thread pool initialized with 6761 threads
+[2026-02-21 16:03:52,910] [INFO] [scheduler] [PID:15621] [TID:0x897e] Processing batch BATCH-96NK6N — 9690 items queued
+[2026-02-21 16:03:54,713] [CRITICAL] [scheduler] [PID:35495] [TID:0x60e6] exception: OutOfMemoryError — Java heap space exceeded (443MB allocated)
+    at com.app.internal.Handler.execute(Unknown Source)
+    at com.app.core.Dispatcher.dispatch(Dispatcher.java:221)
+    at java.base/java.lang.Thread.run(Thread.java:868)
+[2026-02-21 16:03:55,282] [INFO] [scheduler] [PID:24570] [TID:0x214a] Listening on 0.0.0.0:8080
+[2026-02-21 16:03:57,266] [INFO] [scheduler] [PID:8677] [TID:0xf362] Worker thread pool initialized with 1257 threads
+[2026-02-21 16:04:02,139] [CRITICAL] [scheduler] [PID:64860] [TID:0xd78a] exception: ConcurrentModificationException on HashMap during iteration
+[2026-02-21 16:04:06,163] [INFO] [scheduler] [PID:20139] [TID:0x87cb] Rotating log file — archiving config.yml
+[2026-02-21 16:04:10,306] [INFO] [scheduler] [PID:30045] [TID:0xd9f5] New client connection from 137.164.191.125:27017
+[2026-02-21 16:04:14,461] [CRITICAL] [scheduler] [PID:7913] [TID:0x9422] exception: ClassCastException — cannot cast Integer to ResponseEntity
+[2026-02-21 16:04:18,624] [INFO] [scheduler] [PID:39668] [TID:0x2002] Incoming request: POST /health from 159.111.40.51
+[2026-02-21 16:04:20,714] [INFO] [scheduler] [PID:52313] [TID:0x51f8] Loading configuration from /etc/app/config.yml
+[2026-02-21 16:04:23,804] [INFO] [scheduler] [PID:53422] [TID:0x52ae] Worker thread pool initialized with 1125 threads

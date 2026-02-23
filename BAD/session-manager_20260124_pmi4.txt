@@ -1,0 +1,42 @@
+[2026-02-22 04:00:27,624] [INFO] [health-monitor] [PID:53292] [TID:0x7c6e] Garbage collection completed in 9145ms — freed 2270MB
+[2026-02-22 04:00:30,819] [CRITICAL] [health-monitor] [PID:12120] [TID:0x1172] error: Authentication failed for user_id=65mf5z — invalid credentials
+[2026-02-22 04:00:34,643] [WARNING] [health-monitor] [PID:48315] [TID:0x6c15] error: Unable to write to file /var/log/app/report.pdf — Permission denied
+[2026-02-22 04:00:39,336] [DEBUG] [health-monitor] [PID:44566] [TID:0xbd18] Worker thread pool initialized with 7405 threads
+[2026-02-22 04:00:41,556] [INFO] [health-monitor] [PID:25010] [TID:0xef9c] Starting scheduled job: cleanup_expired_sessions
+[2026-02-22 04:00:46,440] [CRITICAL] [health-monitor] [PID:50244] [TID:0x197c] error: Unable to write to file /var/log/app/backup.tar.gz — Permission denied
+[2026-02-22 04:00:49,249] [WARNING] [health-monitor] [PID:2983] [TID:0x336a] error: Failed to parse JSON payload — unexpected token at position 190
+[2026-02-22 04:00:51,891] [ERROR] [health-monitor] [PID:55037] [TID:0x1f28] error: SSL handshake error with upstream server — certificate expired
+[2026-02-22 04:00:52,687] [INFO] [health-monitor] [PID:15845] [TID:0x5603] Loading configuration from /etc/app/config.yml
+[2026-02-22 04:00:56,067] [CRITICAL] [health-monitor] [PID:51702] [TID:0x9b65] error: Unable to write to file /var/log/app/config.yml — Permission denied
+[2026-02-22 04:00:59,050] [WARNING] [health-monitor] [PID:38541] [TID:0xcac4] error: Unable to write to file /var/log/app/report.pdf — Permission denied
+[2026-02-22 04:01:03,834] [CRITICAL] [health-monitor] [PID:8339] [TID:0x4499] error: DNS resolution failed for host cache-01.internal
+[2026-02-22 04:01:05,212] [INFO] [health-monitor] [PID:51428] [TID:0x448e] New client connection from 33.97.172.220:6379
+[2026-02-22 04:01:07,913] [ERROR] [health-monitor] [PID:31992] [TID:0x1c0a] error: Failed to parse JSON payload — unexpected token at position 5
+[2026-02-22 04:01:09,703] [INFO] [health-monitor] [PID:65286] [TID:0xa543] Heartbeat received from node node-12
+[2026-02-22 04:01:10,195] [ERROR] [health-monitor] [PID:65439] [TID:0x5280] error: Failed to parse JSON payload — unexpected token at position 179
+[2026-02-22 04:01:10,800] [ERROR] [health-monitor] [PID:17395] [TID:0x81a8] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-22 04:01:12,078] [CRITICAL] [health-monitor] [PID:40908] [TID:0x2407] error: Failed to parse JSON payload — unexpected token at position 14
+[2026-02-22 04:01:15,207] [WARNING] [health-monitor] [PID:24788] [TID:0xfb8f] error: Unable to write to file /var/log/app/backup.tar.gz — Permission denied
+[2026-02-22 04:01:15,631] [INFO] [health-monitor] [PID:57122] [TID:0xa776] Incoming request: PUT /api/v1/users from 84.217.41.114
+[2026-02-22 04:01:16,937] [ERROR] [health-monitor] [PID:54773] [TID:0xecef] error: Connection refused to database host 10.0.3.40:3306
+[2026-02-22 04:01:17,875] [INFO] [health-monitor] [PID:38636] [TID:0xdb5f] Listening on 0.0.0.0:27017
+[2026-02-22 04:01:21,093] [INFO] [health-monitor] [PID:58146] [TID:0x8875] Worker thread pool initialized with 5782 threads
+[2026-02-22 04:01:24,902] [INFO] [health-monitor] [PID:57267] [TID:0xaf7b] Processing batch BATCH-LCLO5V — 2490 items queued
+[2026-02-22 04:01:26,109] [DEBUG] [health-monitor] [PID:56900] [TID:0xcd77] Garbage collection completed in 2736ms — freed 2645MB
+[2026-02-22 04:01:27,478] [DEBUG] [health-monitor] [PID:16160] [TID:0x4d09] New client connection from 143.61.239.236:9200
+[2026-02-22 04:01:30,049] [DEBUG] [health-monitor] [PID:60864] [TID:0xf760] New client connection from 89.101.133.194:6379
+[2026-02-22 04:01:30,687] [INFO] [health-monitor] [PID:28405] [TID:0x6ca5] Listening on 0.0.0.0:3306
+[2026-02-22 04:01:33,781] [INFO] [health-monitor] [PID:21392] [TID:0xa5c9] New client connection from 80.205.115.138:9200
+[2026-02-22 04:01:35,640] [WARNING] [health-monitor] [PID:64322] [TID:0x1f64] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-22 04:01:35,964] [ERROR] [health-monitor] [PID:49920] [TID:0x6814] error: Failed to parse JSON payload — unexpected token at position 441
+[2026-02-22 04:01:37,315] [INFO] [health-monitor] [PID:27625] [TID:0x41d6] Garbage collection completed in 6254ms — freed 1248MB
+[2026-02-22 04:01:38,809] [INFO] [health-monitor] [PID:4044] [TID:0xea69] Worker thread pool initialized with 462 threads
+[2026-02-22 04:01:43,204] [INFO] [health-monitor] [PID:38750] [TID:0x2b66] Starting scheduled job: sync_inventory
+[2026-02-22 04:01:47,618] [WARNING] [health-monitor] [PID:25012] [TID:0xaef9] error: DNS resolution failed for host db-primary.internal
+[2026-02-22 04:01:52,050] [INFO] [health-monitor] [PID:64571] [TID:0x1874] Incoming request: POST /api/v1/orders from 191.111.1.185
+[2026-02-22 04:01:56,400] [DEBUG] [health-monitor] [PID:14955] [TID:0x90a7] Incoming request: DELETE /api/v1/orders from 74.248.134.75
+[2026-02-22 04:01:56,683] [WARNING] [health-monitor] [PID:54769] [TID:0x80a4] error: Max retry attempts (5) reached for queue message id=s8vh3tun2l
+[2026-02-22 04:02:01,167] [WARNING] [health-monitor] [PID:4688] [TID:0x389c] error: Failed to parse JSON payload — unexpected token at position 440
+[2026-02-22 04:02:04,683] [WARNING] [health-monitor] [PID:26840] [TID:0x9695] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-22 04:02:09,397] [INFO] [health-monitor] [PID:11195] [TID:0x8df7] Heartbeat received from node node-01
+[2026-02-22 04:02:11,551] [CRITICAL] [health-monitor] [PID:54387] [TID:0x4633] error: DNS resolution failed for host queue.internal

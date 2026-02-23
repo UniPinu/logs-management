@@ -1,0 +1,36 @@
+[2026-02-21 17:00:27,016] [INFO] [data-pipeline] [PID:50132] [TID:0xd654] Worker thread pool initialized with 1263 threads
+[2026-02-21 17:00:28,343] [ERROR] [data-pipeline] [PID:53374] [TID:0xfa7a] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-21 17:00:31,583] [INFO] [data-pipeline] [PID:7727] [TID:0xb2d4] Worker thread pool initialized with 7911 threads
+[2026-02-21 17:00:33,932] [INFO] [data-pipeline] [PID:53465] [TID:0xf02c] Garbage collection completed in 9401ms — freed 2502MB
+[2026-02-21 17:00:36,388] [INFO] [data-pipeline] [PID:33583] [TID:0x408e] New client connection from 149.193.222.10:3306
+[2026-02-21 17:00:38,049] [INFO] [data-pipeline] [PID:24506] [TID:0xfdae] Starting scheduled job: cleanup_expired_sessions
+[2026-02-21 17:00:38,573] [DEBUG] [data-pipeline] [PID:5642] [TID:0x415e] New client connection from 179.245.47.115:5432
+[2026-02-21 17:00:41,510] [INFO] [data-pipeline] [PID:44394] [TID:0x2321] New client connection from 160.41.214.53:3306
+[2026-02-21 17:00:43,351] [INFO] [data-pipeline] [PID:2706] [TID:0xf311] Processing batch BATCH-A2XHTI — 7247 items queued
+[2026-02-21 17:00:44,334] [WARNING] [data-pipeline] [PID:37188] [TID:0x667a] error: Unable to write to file /var/log/app/data.csv — Permission denied
+[2026-02-21 17:00:46,345] [WARNING] [data-pipeline] [PID:60300] [TID:0xc28b] error: Memory allocation failed — OOM killer invoked for PID 53291
+[2026-02-21 17:00:49,542] [INFO] [data-pipeline] [PID:39150] [TID:0x4e59] Loading configuration from /etc/app/config.yml
+[2026-02-21 17:00:53,123] [INFO] [data-pipeline] [PID:42024] [TID:0xd1d5] Worker thread pool initialized with 2246 threads
+[2026-02-21 17:00:56,701] [INFO] [data-pipeline] [PID:24724] [TID:0x2b11] New client connection from 69.52.249.82:9200
+[2026-02-21 17:00:57,559] [ERROR] [data-pipeline] [PID:30688] [TID:0xc07a] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 17:01:01,734] [INFO] [data-pipeline] [PID:52499] [TID:0xed56] Loading configuration from /etc/app/config.yml
+[2026-02-21 17:01:05,581] [WARNING] [data-pipeline] [PID:16696] [TID:0x49cd] error: Authentication failed for user_id=cahoch — invalid credentials
+[2026-02-21 17:01:10,283] [INFO] [data-pipeline] [PID:22408] [TID:0x9b00] Listening on 0.0.0.0:6379
+[2026-02-21 17:01:14,150] [WARNING] [data-pipeline] [PID:54660] [TID:0x4dcf] error: Connection refused to database host 10.0.3.63:8080
+[2026-02-21 17:01:15,240] [DEBUG] [data-pipeline] [PID:47198] [TID:0x88f9] Starting scheduled job: cleanup_expired_sessions
+[2026-02-21 17:01:15,646] [INFO] [data-pipeline] [PID:44387] [TID:0x58f1] Garbage collection completed in 3898ms — freed 3670MB
+[2026-02-21 17:01:18,556] [DEBUG] [data-pipeline] [PID:60411] [TID:0x228e] Rotating log file — archiving data.csv
+[2026-02-21 17:01:20,570] [DEBUG] [data-pipeline] [PID:43921] [TID:0x4bcd] Loading configuration from /etc/app/config.yml
+[2026-02-21 17:01:20,761] [DEBUG] [data-pipeline] [PID:23536] [TID:0xe8d3] Listening on 0.0.0.0:3306
+[2026-02-21 17:01:24,777] [ERROR] [data-pipeline] [PID:24323] [TID:0xe9ef] error: Memory allocation failed — OOM killer invoked for PID 1004
+[2026-02-21 17:01:28,261] [INFO] [data-pipeline] [PID:10137] [TID:0x3cc9] Incoming request: PATCH /api/v1/payments from 186.91.108.6
+[2026-02-21 17:01:31,494] [CRITICAL] [data-pipeline] [PID:42647] [TID:0x71dd] error: Authentication failed for user_id=232v1o — invalid credentials
+[2026-02-21 17:01:33,271] [WARNING] [data-pipeline] [PID:56649] [TID:0xdc9a] error: Disk space critically low on /dev/sda1 (97% used)
+[2026-02-21 17:01:37,995] [DEBUG] [data-pipeline] [PID:9295] [TID:0x26df] Heartbeat received from node node-05
+[2026-02-21 17:01:42,652] [ERROR] [data-pipeline] [PID:54765] [TID:0x6068] error: Max retry attempts (5) reached for queue message id=98eo57bppr
+[2026-02-21 17:01:47,226] [INFO] [data-pipeline] [PID:28009] [TID:0xaeda] Listening on 0.0.0.0:6379
+[2026-02-21 17:01:49,373] [ERROR] [data-pipeline] [PID:44390] [TID:0x7e8c] error: Disk space critically low on /dev/sda1 (99% used)
+[2026-02-21 17:01:50,648] [CRITICAL] [data-pipeline] [PID:27703] [TID:0xa109] error: DNS resolution failed for host db-primary.internal
+[2026-02-21 17:01:52,558] [ERROR] [data-pipeline] [PID:57986] [TID:0x9c76] error: Unable to write to file /var/log/app/config.yml — Permission denied
+[2026-02-21 17:01:56,956] [CRITICAL] [data-pipeline] [PID:44741] [TID:0x652b] error: SSL handshake error with upstream server — certificate expired
+[2026-02-21 17:02:00,170] [DEBUG] [data-pipeline] [PID:52983] [TID:0xff97] Rotating log file — archiving report.pdf

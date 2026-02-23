@@ -1,0 +1,100 @@
+[2026-02-22 18:00:27,086] [CRITICAL] [cache-layer] [PID:42488] [TID:0xc700] error: Failed to parse JSON payload — unexpected token at position 272
+[2026-02-22 18:00:29,495] [WARNING] [cache-layer] [PID:26925] [TID:0xf6ce] error: Rate limit exceeded for client IP 100.47.201.183 — 429 Too Many Requests
+[2026-02-22 18:00:34,421] [INFO] [cache-layer] [PID:3824] [TID:0xdeba] Loading configuration from /etc/app/config.yml
+[2026-02-22 18:00:35,006] [ERROR] [cache-layer] [PID:60052] [TID:0xf00a] error: SSL handshake error with upstream server — certificate expired
+[2026-02-22 18:00:38,915] [ERROR] [cache-layer] [PID:2849] [TID:0x2a12] error: SSL handshake error with upstream server — certificate expired
+[2026-02-22 18:00:39,555] [INFO] [cache-layer] [PID:16927] [TID:0xd472] Listening on 0.0.0.0:8443
+[2026-02-22 18:00:43,278] [ERROR] [cache-layer] [PID:13561] [TID:0x1f2a] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-22 18:00:44,872] [INFO] [cache-layer] [PID:57950] [TID:0x985d] Incoming request: DELETE /auth/token from 176.249.60.102
+[2026-02-22 18:00:46,929] [INFO] [cache-layer] [PID:56762] [TID:0xa33b] Garbage collection completed in 9324ms — freed 4096MB
+[2026-02-22 18:00:47,205] [CRITICAL] [cache-layer] [PID:36821] [TID:0xcfc0] error: Rate limit exceeded for client IP 85.192.33.170 — 429 Too Many Requests
+[2026-02-22 18:00:47,318] [INFO] [cache-layer] [PID:51341] [TID:0x7394] Incoming request: GET /auth/token from 134.179.128.163
+[2026-02-22 18:00:50,646] [INFO] [cache-layer] [PID:4837] [TID:0x89f4] Rotating log file — archiving data.csv
+[2026-02-22 18:00:54,716] [INFO] [cache-layer] [PID:48367] [TID:0x5e03] Listening on 0.0.0.0:9200
+[2026-02-22 18:00:54,788] [CRITICAL] [cache-layer] [PID:42804] [TID:0x8626] error: SSL handshake error with upstream server — certificate expired
+[2026-02-22 18:00:59,645] [INFO] [cache-layer] [PID:32690] [TID:0xe883] Heartbeat received from node node-12
+[2026-02-22 18:01:00,754] [INFO] [cache-layer] [PID:53480] [TID:0xa27e] New client connection from 61.201.39.16:8080
+[2026-02-22 18:01:03,992] [ERROR] [cache-layer] [PID:8365] [TID:0x3d1c] error: Disk space critically low on /dev/sda1 (99% used)
+[2026-02-22 18:01:04,790] [INFO] [cache-layer] [PID:51908] [TID:0x4361] Starting scheduled job: sync_inventory
+[2026-02-22 18:01:06,400] [INFO] [cache-layer] [PID:37198] [TID:0x4ff7] Rotating log file — archiving upload.png
+[2026-02-22 18:01:07,446] [DEBUG] [cache-layer] [PID:8652] [TID:0xd291] New client connection from 131.51.185.136:5432
+[2026-02-22 18:01:12,342] [INFO] [cache-layer] [PID:64077] [TID:0x51cd] Loading configuration from /etc/app/config.yml
+[2026-02-22 18:01:16,085] [INFO] [cache-layer] [PID:59103] [TID:0xeb42] Listening on 0.0.0.0:8443
+[2026-02-22 18:01:20,147] [INFO] [cache-layer] [PID:17397] [TID:0xc1a8] Listening on 0.0.0.0:8080
+[2026-02-22 18:01:24,646] [ERROR] [cache-layer] [PID:43824] [TID:0xc494] error: Failed to parse JSON payload — unexpected token at position 297
+[2026-02-22 18:01:28,600] [WARNING] [cache-layer] [PID:30452] [TID:0x4d44] error: Disk space critically low on /dev/sda1 (95% used)
+[2026-02-22 18:01:30,272] [INFO] [cache-layer] [PID:42736] [TID:0xeefd] Rotating log file — archiving backup.tar.gz
+[2026-02-22 18:01:30,921] [DEBUG] [cache-layer] [PID:41782] [TID:0xa470] Heartbeat received from node node-02
+[2026-02-22 18:01:34,888] [INFO] [cache-layer] [PID:50131] [TID:0xa585] Processing batch BATCH-ZTENOE — 7009 items queued
+[2026-02-22 18:01:35,246] [WARNING] [cache-layer] [PID:37460] [TID:0x1a14] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-22 18:01:35,529] [INFO] [cache-layer] [PID:44555] [TID:0x7063] Processing batch BATCH-5OK8UU — 6779 items queued
+[2026-02-22 18:01:39,346] [WARNING] [cache-layer] [PID:48680] [TID:0x43e6] error: Disk space critically low on /dev/sda1 (99% used)
+[2026-02-22 18:01:41,904] [WARNING] [cache-layer] [PID:38133] [TID:0x95f7] error: Authentication failed for user_id=p5aapa — invalid credentials
+[2026-02-22 18:01:44,598] [ERROR] [cache-layer] [PID:33806] [TID:0x65d2] error: Failed to parse JSON payload — unexpected token at position 19
+[2026-02-22 18:01:48,974] [ERROR] [cache-layer] [PID:45660] [TID:0x7818] error: Rate limit exceeded for client IP 66.15.232.57 — 429 Too Many Requests
+[2026-02-22 18:01:51,754] [INFO] [cache-layer] [PID:24607] [TID:0xb9b8] Worker thread pool initialized with 948 threads
+[2026-02-22 18:01:53,595] [INFO] [cache-layer] [PID:23699] [TID:0x1850] Heartbeat received from node node-11
+[2026-02-22 18:01:54,574] [INFO] [cache-layer] [PID:18249] [TID:0xdfc2] Worker thread pool initialized with 7413 threads
+[2026-02-22 18:01:56,924] [INFO] [cache-layer] [PID:52064] [TID:0xbf94] New client connection from 77.155.209.165:8080
+[2026-02-22 18:02:01,021] [DEBUG] [cache-layer] [PID:31460] [TID:0xfa7b] Loading configuration from /etc/app/config.yml
+[2026-02-22 18:02:03,465] [WARNING] [cache-layer] [PID:37784] [TID:0x7434] error: SSL handshake error with upstream server — certificate expired
+[2026-02-22 18:02:06,592] [INFO] [cache-layer] [PID:14459] [TID:0x54eb] Starting scheduled job: sync_inventory
+[2026-02-22 18:02:06,722] [ERROR] [cache-layer] [PID:7569] [TID:0x4c95] error: Rate limit exceeded for client IP 112.158.182.208 — 429 Too Many Requests
+[2026-02-22 18:02:07,898] [ERROR] [cache-layer] [PID:48922] [TID:0xf1ea] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-22 18:02:09,277] [INFO] [cache-layer] [PID:42845] [TID:0xa185] Processing batch BATCH-1JK9NH — 6097 items queued
+[2026-02-22 18:02:10,980] [INFO] [cache-layer] [PID:50111] [TID:0xea88] Loading configuration from /etc/app/config.yml
+[2026-02-22 18:02:13,344] [DEBUG] [cache-layer] [PID:37986] [TID:0x5406] Heartbeat received from node node-09
+[2026-02-22 18:02:17,218] [INFO] [cache-layer] [PID:48410] [TID:0xca27] Worker thread pool initialized with 8742 threads
+[2026-02-22 18:02:19,809] [DEBUG] [cache-layer] [PID:15535] [TID:0xd24b] Incoming request: GET /api/v1/orders from 166.170.174.123
+[2026-02-22 18:02:20,454] [ERROR] [cache-layer] [PID:28051] [TID:0xe5e3] error: Failed to parse JSON payload — unexpected token at position 480
+[2026-02-22 18:02:23,658] [CRITICAL] [cache-layer] [PID:36445] [TID:0x9ce0] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-22 18:02:27,221] [INFO] [cache-layer] [PID:21023] [TID:0x8e16] Incoming request: DELETE /api/v1/orders from 62.188.25.221
+[2026-02-22 18:02:31,463] [INFO] [cache-layer] [PID:15574] [TID:0xd7e6] Processing batch BATCH-THYIAG — 64 items queued
+[2026-02-22 18:02:35,224] [INFO] [cache-layer] [PID:30385] [TID:0x157c] Rotating log file — archiving config.yml
+[2026-02-22 18:02:35,362] [CRITICAL] [cache-layer] [PID:27733] [TID:0x21dd] error: SSL handshake error with upstream server — certificate expired
+[2026-02-22 18:02:37,699] [INFO] [cache-layer] [PID:41520] [TID:0x4aec] Worker thread pool initialized with 8997 threads
+[2026-02-22 18:02:42,543] [INFO] [cache-layer] [PID:57833] [TID:0x7903] Loading configuration from /etc/app/config.yml
+[2026-02-22 18:02:46,762] [CRITICAL] [cache-layer] [PID:35975] [TID:0x5dee] error: Max retry attempts (5) reached for queue message id=f3fnh8xfgm
+[2026-02-22 18:02:49,148] [INFO] [cache-layer] [PID:37989] [TID:0xf758] Incoming request: PUT /api/v1/users from 30.67.8.247
+[2026-02-22 18:02:52,879] [INFO] [cache-layer] [PID:20081] [TID:0xc33e] Listening on 0.0.0.0:8080
+[2026-02-22 18:02:57,421] [INFO] [cache-layer] [PID:3146] [TID:0x4f1d] Listening on 0.0.0.0:3306
+[2026-02-22 18:02:58,246] [DEBUG] [cache-layer] [PID:31628] [TID:0x84e6] Heartbeat received from node node-12
+[2026-02-22 18:02:58,797] [INFO] [cache-layer] [PID:55895] [TID:0x2df7] Worker thread pool initialized with 5578 threads
+[2026-02-22 18:03:00,437] [INFO] [cache-layer] [PID:1515] [TID:0x6ff2] Worker thread pool initialized with 6536 threads
+[2026-02-22 18:03:05,057] [INFO] [cache-layer] [PID:30398] [TID:0x48f9] Processing batch BATCH-97WIFQ — 5563 items queued
+[2026-02-22 18:03:07,194] [WARNING] [cache-layer] [PID:15599] [TID:0x7109] error: Max retry attempts (5) reached for queue message id=llu4ethowi
+[2026-02-22 18:03:10,927] [WARNING] [cache-layer] [PID:9015] [TID:0x1322] error: Authentication failed for user_id=9tlsx4 — invalid credentials
+[2026-02-22 18:03:11,727] [INFO] [cache-layer] [PID:30496] [TID:0xb126] Worker thread pool initialized with 9744 threads
+[2026-02-22 18:03:16,705] [WARNING] [cache-layer] [PID:1291] [TID:0xb786] error: Failed to parse JSON payload — unexpected token at position 123
+[2026-02-22 18:03:18,300] [INFO] [cache-layer] [PID:3552] [TID:0x49ea] Loading configuration from /etc/app/config.yml
+[2026-02-22 18:03:18,918] [DEBUG] [cache-layer] [PID:17453] [TID:0xd6a2] Incoming request: POST /auth/token from 151.207.56.70
+[2026-02-22 18:03:23,126] [INFO] [cache-layer] [PID:60050] [TID:0xcfac] Listening on 0.0.0.0:8080
+[2026-02-22 18:03:27,977] [INFO] [cache-layer] [PID:61935] [TID:0x4d04] Worker thread pool initialized with 2613 threads
+[2026-02-22 18:03:30,938] [INFO] [cache-layer] [PID:10290] [TID:0x75da] New client connection from 120.80.228.69:6379
+[2026-02-22 18:03:31,315] [INFO] [cache-layer] [PID:39439] [TID:0xacaf] Heartbeat received from node node-01
+[2026-02-22 18:03:34,870] [WARNING] [cache-layer] [PID:4728] [TID:0xe30b] error: Timeout exceeded (30000ms) while waiting for response from upstream
+[2026-02-22 18:03:38,041] [WARNING] [cache-layer] [PID:59611] [TID:0xebca] error: Max retry attempts (5) reached for queue message id=4kwgxexn6p
+[2026-02-22 18:03:40,430] [WARNING] [cache-layer] [PID:51505] [TID:0x6a83] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-22 18:03:42,733] [ERROR] [cache-layer] [PID:38914] [TID:0xd1b1] error: Disk space critically low on /dev/sda1 (91% used)
+[2026-02-22 18:03:46,129] [CRITICAL] [cache-layer] [PID:42496] [TID:0xef14] error: Unable to write to file /var/log/app/report.pdf — Permission denied
+[2026-02-22 18:03:48,787] [CRITICAL] [cache-layer] [PID:49715] [TID:0xb10f] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-22 18:03:52,334] [INFO] [cache-layer] [PID:33448] [TID:0x2af7] Incoming request: GET /api/v1/orders from 109.227.165.201
+[2026-02-22 18:03:53,903] [WARNING] [cache-layer] [PID:46684] [TID:0xb353] error: Connection refused to database host 10.0.3.144:27017
+[2026-02-22 18:03:56,694] [ERROR] [cache-layer] [PID:32314] [TID:0x59f8] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-22 18:03:58,071] [CRITICAL] [cache-layer] [PID:44805] [TID:0x5976] error: SSL handshake error with upstream server — certificate expired
+[2026-02-22 18:03:59,241] [CRITICAL] [cache-layer] [PID:22072] [TID:0x9b87] error: DNS resolution failed for host cache-01.internal
+[2026-02-22 18:04:02,255] [INFO] [cache-layer] [PID:58094] [TID:0x520e] Listening on 0.0.0.0:9200
+[2026-02-22 18:04:02,634] [INFO] [cache-layer] [PID:38774] [TID:0xbe59] Starting scheduled job: purge_cache
+[2026-02-22 18:04:03,005] [INFO] [cache-layer] [PID:60907] [TID:0x8557] Garbage collection completed in 1153ms — freed 3858MB
+[2026-02-22 18:04:05,771] [INFO] [cache-layer] [PID:22896] [TID:0xa597] Loading configuration from /etc/app/config.yml
+[2026-02-22 18:04:09,278] [DEBUG] [cache-layer] [PID:19368] [TID:0x8aaa] Rotating log file — archiving upload.png
+[2026-02-22 18:04:09,614] [WARNING] [cache-layer] [PID:24610] [TID:0x652b] error: DNS resolution failed for host db-primary.internal
+[2026-02-22 18:04:10,717] [CRITICAL] [cache-layer] [PID:2841] [TID:0xd6dd] error: Deadlock detected on table 'transactions' — rolling back
+[2026-02-22 18:04:13,903] [INFO] [cache-layer] [PID:10511] [TID:0xf2b0] Worker thread pool initialized with 7046 threads
+[2026-02-22 18:04:16,991] [INFO] [cache-layer] [PID:15017] [TID:0xa5c7] Listening on 0.0.0.0:9200
+[2026-02-22 18:04:19,319] [INFO] [cache-layer] [PID:30050] [TID:0x7b34] Garbage collection completed in 6574ms — freed 2792MB
+[2026-02-22 18:04:24,081] [DEBUG] [cache-layer] [PID:58445] [TID:0xcd4c] Starting scheduled job: generate_reports
+[2026-02-22 18:04:26,527] [INFO] [cache-layer] [PID:37386] [TID:0xd3dd] Worker thread pool initialized with 4940 threads
+[2026-02-22 18:04:27,199] [ERROR] [cache-layer] [PID:10625] [TID:0xa5db] error: Max retry attempts (5) reached for queue message id=0d8pmxm6b9
+[2026-02-22 18:04:28,454] [ERROR] [cache-layer] [PID:47018] [TID:0xed07] error: Max retry attempts (5) reached for queue message id=8ss3rlra1i
+[2026-02-22 18:04:29,114] [INFO] [cache-layer] [PID:6044] [TID:0x3bb1] Incoming request: DELETE /api/v1/orders from 170.250.239.162
